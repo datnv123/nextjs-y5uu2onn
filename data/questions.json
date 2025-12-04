@@ -1,0 +1,1513 @@
+[
+  {
+    "question": "Thông tư 86/2024/TT‑BTC có hiệu lực từ ngày nào?",
+    "options": {
+      "a": "01/01/2025",
+      "b": "06/02/2025",
+      "c": "01/07/2025",
+      "d": "03/12/2024"
+    },
+    "answer": "06/02/2025"
+  },
+  {
+    "question": "Thông tư 86/2024/TT‑BTC thay thế Thông tư nào trước đó?",
+    "options": {
+      "a": "78/2014/TT-BTC",
+      "b": "105/2020/TT-BTC",
+      "c": "200/2015/TT-BTC",
+      "d": "100/2022/TT-BTC"
+    },
+    "answer": "105/2020/TT-BTC"
+  },
+  {
+    "question": "Mã số thuế cá nhân, hộ gia đình áp dụng đến hết ngày nào?",
+    "options": {
+      "a": "30/06/2025",
+      "b": "31/12/2025",
+      "c": "01/07/2025",
+      "d": "31/12/2026"
+    },
+    "answer": "30/06/2025"
+  },
+  {
+    "question": "Từ 01/7/2025, số định danh cá nhân thay thế mã số thuế?",
+    "options": {
+      "a": "Không thay đổi",
+      "b": "Có",
+      "c": "Tự động gia hạn",
+      "d": "Cấp mã 15 chữ số"
+    },
+    "answer": "Có"
+  },
+  {
+    "question": "Điều 4 quy định về gì?",
+    "options": {
+      "a": "Hiệu lực Thông tư",
+      "b": "Đối tượng đăng ký thuế",
+      "c": "Thủ tục cấp mã số thuế",
+      "d": "Khôi phục mã"
+    },
+    "answer": "Đối tượng đăng ký thuế"
+  },
+  {
+    "question": "Khi tổ chức thay đổi địa chỉ sang tỉnh khác, trong bao lâu phải nộp hồ sơ đăng ký thuế đến cơ quan thuế nơi đến?",
+    "options": {
+      "a": "05 ngày làm việc",
+      "b": "07 ngày làm việc",
+      "c": "10 ngày làm việc",
+      "d": "15 ngày làm việc"
+    },
+    "answer": "10 ngày làm việc"
+  },
+  {
+    "question": "Cập nhật thay đổi thông tin không có trên giấy chứng nhận trong bao lâu?",
+    "options": {
+      "a": "01 ngày",
+      "b": "02 ngày",
+      "c": "03 ngày",
+      "d": "05 ngày"
+    },
+    "answer": "02 ngày"
+  },
+  {
+    "question": "Tổ chức tách, tổ chức mới đăng ký thuế theo điều nào?",
+    "options": {
+      "a": "14",
+      "b": "20",
+      "c": "7",
+      "d": "31"
+    },
+    "answer": "20"
+  },
+  {
+    "question": "Tổ chức hợp nhất có được giữ mã số thuế cũ?",
+    "options": {
+      "a": "Cấp mới",
+      "b": "Giữ nguyên",
+      "c": "Mã 15 số",
+      "d": "Mã chủ quản"
+    },
+    "answer": "Cấp mới"
+  },
+  {
+    "question": "Khi nhận được đủ hồ sơ đề nghị chấm dứt hiệu lực mã số thuế của NNT là tổ chức, trong vòng bao lâu, cơ quan thuế phải ban hành Thông báo về việc NNT ngừng hoạt động và đang làm thủ tục chấm dứt hiệu lực MST theo mẫu số 17/TB-MST?",
+    "options": {
+      "a": "01 ngày làm việc",
+      "b": "02 ngày làm việc",
+      "c": "03 ngày làm việc",
+      "d": "05 ngày làm việc"
+    },
+    "answer": "02 ngày làm việc"
+  },
+  {
+    "question": "Hồ sơ khôi phục mã số thuế của các tổ chức quy định tại điều nào?",
+    "options": {
+      "a": "18",
+      "b": "33",
+      "c": "14",
+      "d": "20"
+    },
+    "answer": "18"
+  },
+  {
+    "question": "Thông tin đăng ký thuế công khai với trường hợp nào?",
+    "options": {
+      "a": "Đã chấm dứt hiệu lực mã số thuế",
+      "b": "Tạm ngừng/ngừng hoạt động",
+      "c": "Không hoạt động tại địa chỉ đã đăng ký",
+      "d": "Tất cả các phương án trên đều đúng"
+    },
+    "answer": "Tất cả các phương án trên đều đúng"
+  },
+  {
+    "question": "Đăng ký thuế điện tử, cá nhân dùng tài khoản định danh mức độ nào?",
+    "options": {
+      "a": "1",
+      "b": "2",
+      "c": "3",
+      "d": "Không quy định"
+    },
+    "answer": "2"
+  },
+  {
+    "question": "Thay đổi địa chỉ khác tỉnh, NNT là tổ chức nộp hồ sơ ở đâu?",
+    "options": {
+      "a": "CQT/CQ ĐKKD nơi đến",
+      "b": "CQT nơi đi",
+      "c": "Cả hai: CQT nơi đi và CQT/CQ ĐKKD nơi đến",
+      "d": "Bộ Tài chính"
+    },
+    "answer": "Cả hai: CQT nơi đi và CQT/CQ ĐKKD nơi đến"
+  },
+  {
+    "question": "Cá nhân đăng ký thay đổi thông tin đăng ký thuế tại đâu?",
+    "options": {
+      "a": "Nơi chi trả thu nhập",
+      "b": "Cơ quan thuế nơi cá nhân đăng ký thường trú hoặc tạm trú (TH cá nhân không làm việc tại cơ quan chi trả thu nhập hoặc không ủy quyền cho cơ quan chi trả thu nhập)",
+      "c": "Cả 2 đáp án trên",
+      "d": "Không có đáp án nào đúng"
+    },
+    "answer": "Cả 2 đáp án trên"
+  },
+  {
+    "question": "Khi hộ gia đình, cá nhân thay đổi thông tin đăng ký thuế (không thể hiện trên Giấy chứng nhận/Thông báo MST), cơ quan thuế phải cập nhật trong bao nhiêu ngày làm việc kể từ khi nhận đủ hồ sơ?",
+    "options": {
+      "a": "01 ngày làm việc",
+      "b": "02 ngày làm việc",
+      "c": "03 ngày làm việc",
+      "d": "05 ngày làm việc"
+    },
+    "answer": "02 ngày làm việc"
+  },
+  {
+    "question": "Tổ chức bị sáp nhập phải làm gì?",
+    "options": {
+      "a": "Giữ nguyên",
+      "b": "Chấm dứt hiệu lực mã số thuế",
+      "c": "Tách mã mới",
+      "d": "Đăng ký lại"
+    },
+    "answer": "Chấm dứt hiệu lực mã số thuế"
+  },
+  {
+    "question": "Đơn vị phụ thuộc thành độc lập phải làm gì?",
+    "options": {
+      "a": "Giữ mã số thuế cũ",
+      "b": "Chấm dứt mã số thuế cũ, đăng ký mới",
+      "c": "Chỉ đăng ký mới",
+      "d": "Không đổi"
+    },
+    "answer": "Chấm dứt mã số thuế cũ, đăng ký mới"
+  },
+  {
+    "question": "Trường hợp đơn vị phụ thuộc của doanh nghiệp, đơn vị phụ thuộc của hợp tác xã nộp hồ sơ chấm dứt hiệu lực mã số thuế ở đâu?",
+    "options": {
+      "a": "Cơ quan đăng ký kinh doanh",
+      "b": "Cơ quan thuế",
+      "c": "Cả 2 đáp án trên",
+      "d": "Không có đáp án nào đúng"
+    },
+    "answer": "Cả 2 đáp án trên"
+  },
+  {
+    "question": "Nếu văn bản dẫn chiếu bị thay thế, thực hiện theo văn bản nào?",
+    "options": {
+      "a": "Theo Thông tư 86 cũ",
+      "b": "Theo văn bản mới",
+      "c": "Theo văn bản cũ",
+      "d": "Không áp dụng"
+    },
+    "answer": "Theo văn bản mới"
+  },
+  {
+    "question": "Lập và phê duyệt kế hoạch kiểm tra hồ sơ thuế năm",
+    "options": {
+      "a": "Thực hiện 1 lần/ 1 năm",
+      "b": "Thực hiện 2 lần/ 1 năm, kế hoạch ban đầu bà kế hoạch bổ sung",
+      "c": "Có thể bổ sung, điều chỉnh tùy thuộc vào thực tế phát sinh",
+      "d": "Có thể bổ sung vào tháng 6 hàng năm"
+    },
+    "answer": "Có thể bổ sung, điều chỉnh tùy thuộc vào thực tế phát sinh"
+  },
+  {
+    "question": "Tổ kiểm tra tại trụ sở cơ quan thuế được quy định:",
+    "options": {
+      "a": "Tối thiểu 02 người/01 Tổ kiểm tra, cố định trong 1 năm",
+      "b": "Tối thiểu 02 người/01 Tổ kiểm tra, có thể thay đổi trong 1 năm",
+      "c": "02 người/01 Tổ kiểm tra, cố định trong 1 năm",
+      "d": "02 người/01 Tổ kiểm tra, có thể thay đổi trong 1 năm"
+    },
+    "answer": "Tối thiểu 02 người/01 Tổ kiểm tra, có thể thay đổi trong 1 năm"
+  },
+  {
+    "question": "Hết thời hạn theo thông báo lần 2 của cơ quan thuế mà người nộp thuế không giải trình, bổ sung thông tin, tài liệu nhưng có kết quả xác minh vẫn hoạt động tại địa chỉ đăng ký kinh doanh; hoặc không khai bổ sung hồ sơ thuế; hoặc giải trình, khai bổ sung hồ sơ thuế nhưng không chứng minh được số thuế đã khai là đúng thì Tổ kiểm tra thực hiện:",
+    "options": {
+      "a": "Ấn định thuế",
+      "b": "Ban hành Quyết định kiểm tra thuế tại trụ sở của người nộp thuế",
+      "c": "Xây dựng kế hoạch thanh tra, kiểm tra tại trụ sở người nộp thuế",
+      "d": "Cả 3 phương án trên đều đúng"
+    },
+    "answer": "Ấn định thuế"
+  },
+  {
+    "question": "Hết thời hạn theo thông báo lần 2 của cơ quan thuế mà người nộp thuế không giải trình, bổ sung thông tin, tài liệu thì Tổ kiểm tra thực hiện:",
+    "options": {
+      "a": "Ấn định thuế",
+      "b": "Ban hành Quyết định kiểm tra thuế tại trụ sở của người nộp thuế",
+      "c": "Xây dựng kế hoạch thanh tra, kiểm tra tại trụ sở người nộp thuế",
+      "d": "Cả 3 phương án trên đều sai"
+    },
+    "answer": "Cả 3 phương án trên đều sai"
+  },
+  {
+    "question": "Số tiêu chí chấm điểm của TPR đối với các sắc thuế TNDN, GTGT, TTĐB theo quy định về việc ban hành tiêu chí rủi ro là:",
+    "options": {
+      "a": "TNDN: 9 tiêu chí, GTGT: 4 tiêu chí, TTĐB: 5 tiêu chí.",
+      "b": "TNDN: 8 tiêu chí, GTGT: 5 tiêu chí, TTĐB: 4 tiêu chí.",
+      "c": "TNDN: 8 tiêu chí, GTGT: 4 tiêu chí, TTĐB: 5 tiêu chí.",
+      "d": "TNDN: 8 tiêu chí, GTGT: 5 tiêu chí, TTĐB: 5 tiêu chí."
+    },
+    "answer": "TNDN: 8 tiêu chí, GTGT: 5 tiêu chí, TTĐB: 4 tiêu chí."
+  },
+  {
+    "question": "Theo Quyết định 970/QĐ-TCT ngày 14/7/2023 của TCT quy định hồ sơ trình để thực hiện ra thông báo giải trình, bổ sung thông tin, tài liệu lần 1:",
+    "options": {
+      "a": "Tờ trình, Dự thảo thông báo, Quyết định giao kế hoạch kiểm tra tại trụ sở CQT, Bản nhận xét hồ sơ thuế, Hồ sơ thuế",
+      "b": "Dự thảo thông báo, Quyết định giao nhiệm vụ kiểm tra hồ sơ thuế, Bản nhận xét hồ sơ thuế, Hồ sơ thuế",
+      "c": "Tờ trình, Dự thảo thông báo, Quyết định giao nhiệm vụ kiểm tra hồ sơ thuế, Bản nhận xét hồ sơ thuế, Hồ sơ thuế",
+      "d": "Tờ trình, Dự thảo thông báo, Bản nhận xét hồ sơ thuế, Hồ sơ thuế"
+    },
+    "answer": "Tờ trình, Dự thảo thông báo, Quyết định giao nhiệm vụ kiểm tra hồ sơ thuế, Bản nhận xét hồ sơ thuế, Hồ sơ thuế"
+  },
+  {
+    "question": "Ứng dụng TTR chức năng Tra cứu kết quả kiểm tra tại CQT, tại màn hình nhập điều kiện tra cứu NSD lựa chọn Loại kết quả như thế nào để thực hiện In nhận xét, In thông báo giải trình",
+    "options": {
+      "a": "Loại kết quả: Khác",
+      "b": "Dòng kết quả là Đề xuất",
+      "c": "Dòng kết quả là Kết quả",
+      "d": "Loại kết quả: Tất cả"
+    },
+    "answer": "Dòng kết quả là Kết quả"
+  },
+  {
+    "question": "Sau khi có kết quả phân tích rủi ro hồ sơ khai thuế GTGT tại CQT, công chức kiểm tra thực hiện kiểm tra những hồ sơ có rủi ro như thế nào?",
+    "options": {
+      "a": "Cao, trung bình, thấp, rất thấp, không rủi ro",
+      "b": "Cao, trung bình",
+      "c": "Cao, trung bình, thấp, rất thấp",
+      "d": "Tất cả các đáp án đều sai"
+    },
+    "answer": "Cao, trung bình, thấp, rất thấp"
+  },
+  {
+    "question": "Ngày 26/3/2024, Công ty CP X nộp báo cáo quyết toán thuế TNDN tới Cơ quan thuế. Thời hạn công chức thuế được giao nhiệm vụ kiểm tra thuế phải sử dụng phần mềm ứng dụng kiểm tra để kiểm tra, lập danh sách người nộp thuế có rủi ro cao là ngày bao nhiêu ?",
+    "options": {
+      "a": "Ngày 20/04/2024",
+      "b": "Ngày 30/04/2024",
+      "c": "Ngày 25/04/2024",
+      "d": "Ngày 31/12/2024"
+    },
+    "answer": "Ngày 25/04/2024"
+  },
+  {
+    "question": "Sau khi ra thông báo lần 1, văn bản giải trình của NNT có thể là:",
+    "options": {
+      "a": "Văn bản giấy gửi bộ phận một cửa",
+      "b": "Văn bản giải trình bằng phương thức điện tử",
+      "c": "Văn bản giấy hoặc bằng phương thức điện tử",
+      "d": "Tất cả các đáp án đều đúng"
+    },
+    "answer": "Văn bản giấy hoặc bằng phương thức điện tử"
+  },
+  {
+    "question": "Thông tư 31/2021/TT-BTC ngày 17/5/2021 quy định phương pháp đánh giá tuân thủ pháp luật thuế và phân loại mức độ rủi ro NNT",
+    "options": {
+      "a": "Phương pháp chấm điểm và phân loại theo điểm; Phương pháp học máy; Phương pháp xếp hạng theo danh mục",
+      "b": "Phương pháp chấm điểm và phân loại theo điểm; Phương pháp phân tích hồ sơ; Phương pháp xếp hạng theo danh mục",
+      "c": "Phương pháp chấm điểm và phân loại theo điểm; Phương pháp phân tích hồ sơ; Phương pháp xếp hạng theo mức độ rủi ro",
+      "d": "Phương pháp chấm điểm và phân loại theo điểm; Phương pháp học máy; Phương pháp xếp hạng theo mức độ rủi ro"
+    },
+    "answer": "Phương pháp chấm điểm và phân loại theo điểm; Phương pháp học máy; Phương pháp xếp hạng theo danh mục"
+  },
+  {
+    "question": "Thông tư 31/2021/TT-BTC ngày 17/5/2021 quy định các mức độ tuân thủ pháp luật thuế, rủi ro NNT:",
+    "options": {
+      "a": "Mức 1.Tuân thủ cao, Mức 2.Tuân thủ trung bình, Mức 3.Tuân thủ thấp, Mức 4. Tuân thủ rất thấp, Mức 5. Không tuân thủ",
+      "b": "Mức 1.Tuân thủ cao, Mức 2.Tuân thủ trung bình, Mức 3.Tuân thủ thấp, Mức 4.Không tuân thủ",
+      "c": "Mức 1.Tuân thủ cao, Mức 2.Tuân thủ trung bình, Mức 3.Tuân thủ thấp",
+      "d": "Mức 1.Tuân thủ cao, Mức 2.Tuân thủ vừa, Mức 3.Tuân thủ thấp, Mức 4.Không tuân thủ"
+    },
+    "answer": "Mức 1.Tuân thủ cao, Mức 2.Tuân thủ trung bình, Mức 3.Tuân thủ thấp, Mức 4.Không tuân thủ"
+  },
+  {
+    "question": "Thông tư 31/2021/TT-BTC ngày 17/5/2021, việc áp dụng quản lý rủi ro trong kiểm tra hồ sơ khai thuế tại trụ sở của cơ quan thuế được quy định:",
+    "options": {
+      "a": "Rủi ro cao và trung bình: Thực hiện phân tích hồ sơ, lập danh sách trình thủ trưởng cơ quan thuế kế hoạch kiểm tra tại trụ sở của cơ quan thuế, thực hiện kiểm tra hồ sơ khai thuế tại trụ sở của cơ quan thuế theo quy định;",
+      "b": "Rủi ro cao: Thực hiện phân tích hồ sơ, lập danh sách trình thủ trưởng cơ quan thuế kế hoạch kiểm tra tại trụ sở của cơ quan thuế, thực hiện kiểm tra hồ sơ khai thuế tại trụ sở của cơ quan thuế theo quy định;",
+      "c": "Rủi ro cao, trung bình, thấp: Thực hiện phân tích hồ sơ, lập danh sách trình thủ trưởng cơ quan thuế kế hoạch kiểm tra tại trụ sở của cơ quan thuế, thực hiện kiểm tra hồ sơ khai thuế tại trụ sở của cơ quan thuế theo quy định;",
+      "d": "Rủi ro cao: Thực hiện phân tích hồ sơ, thực hiện kiểm tra hồ sơ khai thuế tại trụ sở của cơ quan thuế theo quy định;"
+    },
+    "answer": "Rủi ro cao: Thực hiện phân tích hồ sơ, lập danh sách trình thủ trưởng cơ quan thuế kế hoạch kiểm tra tại trụ sở của cơ quan thuế, thực hiện kiểm tra hồ sơ khai thuế tại trụ sở của cơ quan thuế theo quy định;"
+  },
+  {
+    "question": "Thông tư 31/2021/TT-BTC ngày 17/5/2021 quy định trường hợp thuộc diện kiểm soát, giám sát trọng điểm có dấu hiệu:",
+    "options": {
+      "a": "NNT chuẩn bị thực hiện các giao dịch qua ngân hàng có dấu hiệu đáng ngờ theo quy định của pháp luật về phòng, chống rửa tiền có liên quan đến trốn thuế, gian lận thuế.",
+      "b": "NNT hoặc người đại diện hợp pháp của NNT sắp bị khởi tố về các hành vi vi phạm về thuế, hóa đơn, chứng từ.",
+      "c": "Cả 2 phương án trên đều đúng",
+      "d": "Cả 2 phương án trên đều sai"
+    },
+    "answer": "Cả 2 phương án trên đều sai"
+  },
+  {
+    "question": "Thông tư 31/2021/TT-BTC ngày 17/5/2021 quy định các dấu hiệu của NNT thuộc diện kiểm soát, giám sát trọng điểm:",
+    "options": {
+      "a": "NNT được lựa chọn từ danh sách NNT thuộc mức không tuân thủ pháp luật thuế, danh sách NNT thuộc mức rủi ro rất cao, rủi ro cao và NNT không giải trình, bổ sung thông tin hoặc có giải trình, bổ sung thông tin nhưng không đầy đủ theo yêu cầu và thời hạn tại thông báo bằng văn bản của cơ quan thuế.",
+      "b": "NNT có dấu hiệu rủi ro cao về thuế thuộc chuyên đề trọng điểm hoặc qua thu thập thông tin từ công tác quản lý của cơ quan thuế cần giám sát quản lý thuế.",
+      "c": "Cả 2 phương án trên đều đúng",
+      "d": "Cả 2 phương án trên đều sai"
+    },
+    "answer": "Cả 2 phương án trên đều đúng"
+  },
+  {
+    "question": "Quyết định số 1582/QĐ-TCT ngày 06/10/2022 quy định: Trên cơ sở tổng điểm rủi ro của từng HSKT, hệ thống QLRR tự động xếp hạng RR của từng HSKT của NNT, qua đó, CQT sử dụng những chỉ tiêu nào để lựa chọn HSKT có dấu hiệu RR để KT?",
+    "options": {
+      "a": "Kết quả xếp hạng mức độ rủi ro",
+      "b": "Số lượng tiêu chí",
+      "c": "Chỉ số trọng yếu",
+      "d": "Cả 3 phương án trên đều đúng"
+    },
+    "answer": "Cả 3 phương án trên đều đúng"
+  },
+  {
+    "question": "Năm 2025, sau khi lựa chọn NNT rủi ro cao từ ứng dụng TPR, sau khi đã loại trừ người nộp thuế thuộc danh sách kế hoạch thanh tra, kiểm tra, chuyên đề thanh tra, kiểm tra tại trụ sở người nộp thuế, công chức thuế được giao nhiệm vụ kiểm tra thuế thực hiện phân tích các tiêu chí rủi ro của ứng dụng để lựa chọn người nộp thuế lập kế hoạch kiểm tra hồ sơ thuế tại trụ sở cơ quan thuế theo tỷ lệ tối thiểu bao nhiêu %/tổng số người nộp thuế rủi ro cao còn lại.",
+    "options": {
+      "a": "50%",
+      "b": "60%",
+      "c": "70%",
+      "d": "80%"
+    },
+    "answer": "50%"
+  },
+  {
+    "question": "Việc lựa chọn kế hoạch kiểm tra hồ sơ thuế tại trụ sở cơ quan thuế được thực hiện theo tiêu chí nào?",
+    "options": {
+      "a": "Ưu tiên thứ tự rủi ro cao",
+      "b": "Ưu tiên lựa chọn người nộp thuế đã quá 05 (năm) năm chưa được thanh tra, kiểm tra thuế",
+      "c": "Ưu tiên thứ tự rủi ro cao, kết hợp xem xét lựa chọn người nộp thuế đã quá 05 (năm) năm chưa được thanh tra, kiểm tra thuế",
+      "d": "Ưu tiên lựa chọn người nộp thuế đã quá 05 (năm) năm chưa được thanh tra, kết hợp NNT có thứ tự rủi ro cao"
+    },
+    "answer": "Ưu tiên thứ tự rủi ro cao, kết hợp xem xét lựa chọn người nộp thuế đã quá 05 (năm) năm chưa được thanh tra, kiểm tra thuế"
+  },
+  {
+    "question": "Danh sách người nộp thuế để kiểm tra tại trụ sở cơ quan thuế nêu trên phải được Lãnh đạo bộ phận kiểm tra thuế trình Thủ trưởng cơ quan thuế trước ngày bao nhiêu hàng năm?",
+    "options": {
+      "a": "25/12",
+      "b": "31/12",
+      "c": "31/01",
+      "d": "15/12"
+    },
+    "answer": "25/12"
+  },
+  {
+    "question": "Thủ trưởng cơ quan thuế ký duyệt danh sách người nộp thuế thuộc kế hoạch kiểm tra tại trụ sở cơ quan thuế trước ngày bao nhiêu hàng năm?",
+    "options": {
+      "a": "25/12",
+      "b": "31/12",
+      "c": "30/12",
+      "d": "15/12"
+    },
+    "answer": "30/12"
+  },
+  {
+    "question": "Danh sách người nộp thuế để kiểm tra hồ sơ thuế tại trụ sở cơ quan thuế có thể điều chỉnh theo thời gian:",
+    "options": {
+      "a": "Hàng tháng",
+      "b": "Hàng quý",
+      "c": "Hàng năm",
+      "d": "Theo thực tế phát sinh"
+    },
+    "answer": "Theo thực tế phát sinh"
+  },
+  {
+    "question": "Danh sách người nộp thuế để kiểm tra hồ sơ thuế tại trụ sở cơ quan thuế có thể điều chỉnh khi:",
+    "options": {
+      "a": "Theo yêu cầu của Lãnh đạo CQT",
+      "b": "Khi thực hiện chạy ứng dụng hỗ trợ để lập kế hoạch, điều chỉnh kế hoạch thanh tra, kiểm tra thuế",
+      "c": "Cả 2 phương án trên đều đúng",
+      "d": "Cả 2 phương án trên đều sai"
+    },
+    "answer": "Khi thực hiện chạy ứng dụng hỗ trợ để lập kế hoạch, điều chỉnh kế hoạch thanh tra, kiểm tra thuế"
+  },
+  {
+    "question": "Theo Quyết định số 970/QĐ-TCT ngày 14/7/2023 Ban hành quy trình kiểm tra thuế, việc kiểm tra các nội dung rủi ro để xác định số tiền thuế phải nộp, số tiền thuế được miễn, số tiền thuế được giảm, số tiền thuế còn được khấu trừ chuyển kỳ sau, số tiền thuế được hoàn theo phương pháp đối chiếu, so sánh được thể hiện như thế nào?",
+    "options": {
+      "a": "Đối chiếu với các dữ liệu của người nộp thuế có quy mô kinh doanh khác, có cùng ngành nghề, mặt hàng đăng ký kinh doanh.",
+      "b": "Đối chiếu với các thông tin, tài liệu thu thập được từ các nguồn đã được cơ quan khác công bố (nếu có).",
+      "c": "Tất cả các phương án trên đều đúng",
+      "d": "Tất cả các phương án trên đều sai"
+    },
+    "answer": "Tất cả các phương án trên đều sai"
+  },
+  {
+    "question": "Theo Quyết định số 970/QĐ-TCT ngày 14/7/2023 Ban hành quy trình kiểm tra thuế, việc kiểm tra các nội dung rủi ro để xác định số tiền thuế phải nộp, số tiền thuế được miễn, số tiền thuế được giảm, số tiền thuế còn được khấu trừ chuyển kỳ sau, số tiền thuế được hoàn theo phương pháp đối chiếu, so sánh như sau:",
+    "options": {
+      "a": "Đối chiếu với các quy định của các văn bản pháp luật về thuế.",
+      "b": "Đối chiếu các chỉ tiêu trong tờ khai thuế với các tài liệu kèm theo (nếu có).",
+      "c": "Đối chiếu các chỉ tiêu phản ánh trong tờ khai thuế, các tài liệu kèm theo tờ khai thuế (nếu có) với tờ khai thuế, các tài liệu kèm theo tờ khai thuế (nếu có) của kỳ kê khai trước.",
+      "d": "Tất cả các phương án trên đều đúng"
+    },
+    "answer": "Tất cả các phương án trên đều đúng"
+  },
+  {
+    "question": "Kết thúc kiểm tra, Tổ kiểm tra thuế phải nhận xét hồ sơ thuế theo mẫu nào?",
+    "options": {
+      "a": "Mẫu số 02/QTKT ban hành kèm theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023",
+      "b": "Mẫu số 02/KTT ban hành kèm theo Thông tư 80/2021/TT-BTC ngày 29/9/2021 hướng dẫn thi hành một số điều của luật quản lý thuế",
+      "c": "Mẫu số 02/KTT ban hành kèm theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023",
+      "d": "Mẫu số 03/KTT ban hành kèm theo Thông tư 80/2021/TT-BTC ngày 29/9/2021 hướng dẫn thi hành một số điều của luật quản lý thuế"
+    },
+    "answer": "Mẫu số 02/QTKT ban hành kèm theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023"
+  },
+  {
+    "question": "Trên cơ sở Quyết định giao nhiệm vụ kiểm tra, Tổ kiểm tra thuế báo cáo Lãnh đạo bộ phận kiểm tra thuế trình Thủ trưởng cơ quan thuế ra thông báo (lần 1) theo mẫu nào yêu cầu người nộp thuế giải trình, bổ sung thông tin tài liệu đối với các nội dung rủi ro phát hiện qua kiểm tra hồ sơ thuế?",
+    "options": {
+      "a": "Mẫu 01/QTKT ban hành kèm theo Thông tư số 80/2021/TT-BTC ngày 29 tháng 9 năm 2021 của Bộ trưởng Bộ Tài chính",
+      "b": "Mẫu 01/KTT ban hành kèm theo Thông tư số 80/2021/TT-BTC ngày 29 tháng 9 năm 2021 của Bộ trưởng Bộ Tài chính",
+      "c": "Mẫu 01/QTKT ban hành kèm theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023",
+      "d": "Mẫu 02/QTKT ban hành kèm theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023"
+    },
+    "answer": "Mẫu 01/KTT ban hành kèm theo Thông tư số 80/2021/TT-BTC ngày 29 tháng 9 năm 2021 của Bộ trưởng Bộ Tài chính"
+  },
+  {
+    "question": "Đối với kiểm tra hồ sơ thuế theo Ứng dụng hỗ trợ kiểm tra toàn bộ, sau bao nhiêu ngày kết thúc hạn nộp hồ sơ thuế, công chức thuế được giao nhiệm vụ kiểm tra thuế sử dụng phần mềm ứng dụng kiểm tra để kiểm tra, lập danh sách người nộp thuế có rủi ro cao?",
+    "options": {
+      "a": "Chậm nhất là 30 ngày",
+      "b": "Chậm nhất là 20 ngày",
+      "c": "Chậm nhất là 15 ngày",
+      "d": "Chậm nhất là 25 ngày"
+    },
+    "answer": "Chậm nhất là 25 ngày"
+  },
+  {
+    "question": "Danh sách người nộp thuế kiểm tra tại trụ sở cơ quan thuế phải được Lãnh đạo bộ phận kiểm tra thuế trình Thủ trưởng cơ quan thuế ký duyệt theo mẫu nào cùng Quyết định giao nhiệm vụ kiểm tra hồ sơ thuế tại trụ sở cơ quan thuế cho từng Tổ kiểm tra thuế",
+    "options": {
+      "a": "Mẫu số 04/QTKT ban hành kèm theo theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023",
+      "b": "Mẫu số 03/QTKT ban hành kèm theo theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023",
+      "c": "Mẫu số 02/QTKT ban hành kèm theo theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023",
+      "d": "Mẫu số 01/QTKT ban hành kèm theo theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023"
+    },
+    "answer": "Mẫu số 01/QTKT ban hành kèm theo theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023"
+  },
+  {
+    "question": "Quyết định giao nhiệm vụ kiểm tra hồ sơ thuế tại trụ sở cơ quan thuế cho từng Tổ kiểm tra thuế được thực hiện theo mẫu nào?",
+    "options": {
+      "a": "Mẫu số 04/QTKT ban hành kèm theo theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023",
+      "b": "Mẫu số 03/QTKT ban hành kèm theo theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023",
+      "c": "Mẫu số 02/QTKT ban hành kèm theo theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023",
+      "d": "Mẫu số 01/QTKT ban hành kèm theo theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023"
+    },
+    "answer": "Mẫu số 03/QTKT ban hành kèm theo theo quy trình tại Quyết định số 970/QĐ-TCT ngày 14/7/2023"
+  },
+  {
+    "question": "Theo Quyết định số 970/QĐ-TCT ngày 14/7/2023 Ban hành quy trình kiểm tra thuế, thời hạn người nộp thuế phải giải trình, bổ sung thông tin tài liệu được ghi trong thông báo là bao nhiêu ngày kể từ ngày cơ quan thuế ban hành thông báo?",
+    "options": {
+      "a": "Không quá 10 ngày",
+      "b": "10 ngày làm việc",
+      "c": "Không quá 10 ngày làm việc",
+      "d": "Trong vòng 10 ngày làm việc"
+    },
+    "answer": "Không quá 10 ngày làm việc"
+  },
+  {
+    "question": "Trường hợp người nộp thuế đã giải trình hoặc bổ sung thông tin, tài liệu nhưng chưa đủ căn cứ chứng minh nội dung khai thuế là chính xác hoặc có những nội dung cần làm rõ thêm hoặc hết thời hạn thông báo lần 1 nhưng người nộp thuế không giải trình thì Tổ kiểm tra thực hiện:",
+    "options": {
+      "a": "Ấn định thuế",
+      "b": "Ban hành Quyết định kiểm tra thuế tại trụ sở của người nộp thuế",
+      "c": "Ra thông báo lần 2",
+      "d": "Cả 3 phương án trên đều đúng"
+    },
+    "answer": "Ra thông báo lần 2"
+  },
+  {
+    "question": "Hồ sơ trình Thủ trưởng cơ quan thuế để thực hiện ra thông báo lần 2:",
+    "options": {
+      "a": "Tờ trình, Dự thảo Thông báo lần 2, Thông báo lần 1; Bản giải trình, các thông tin tài liệu của người nộp thuế bổ sung theo thông báo lần 1 hoặc biên bản làm việc (đối với trường hợp người nộp thuế trực tiếp đến cơ quan thuế giải trình, bổ sung thông tin, tài liệu); Toàn bộ hồ sơ trình theo thông báo giải trình, bổ sung thông tin tài liệu.",
+      "b": "Tờ trình, Dự thảo Thông báo lần 2, Bản giải trình, các thông tin tài liệu của người nộp thuế bổ sung theo thông báo lần 1 hoặc biên bản làm việc (đối với trường hợp người nộp thuế trực tiếp đến cơ quan thuế giải trình, bổ sung thông tin, tài liệu); Thông báo lần 1.",
+      "c": "Dự thảo Thông báo lần 2, Bản giải trình, các thông tin tài liệu của người nộp thuế bổ sung theo thông báo lần 1 hoặc biên bản làm việc (đối với trường hợp người nộp thuế trực tiếp đến cơ quan thuế giải trình, bổ sung thông tin, tài liệu); Toàn bộ hồ sơ trình theo thông báo giải trình, bổ sung thông tin tài liệu; Thông báo lần 1",
+      "d": "Tờ trình, Dự thảo Thông báo lần 2, Bản giải trình, các thông tin tài liệu của người nộp thuế bổ sung theo thông báo lần 1 hoặc biên bản làm việc (đối với trường hợp người nộp thuế trực tiếp đến cơ quan thuế giải trình, bổ sung thông tin, tài liệu); Toàn bộ hồ sơ trình theo thông báo giải trình, bổ sung thông tin tài liệu"
+    },
+    "answer": "Tờ trình, Dự thảo Thông báo lần 2, Bản giải trình, các thông tin tài liệu của người nộp thuế bổ sung theo thông báo lần 1 hoặc biên bản làm việc (đối với trường hợp người nộp thuế trực tiếp đến cơ quan thuế giải trình, bổ sung thông tin, tài liệu); Toàn bộ hồ sơ trình theo thông báo giải trình, bổ sung thông tin tài liệu"
+  },
+  {
+    "question": "Trường hợp sau khi Thông báo lần 1, NNT không thực hiện giải trình mà có công văn đề nghị kiểm tra tại trụ sở NNT, tổ kiểm tra thực hiện:",
+    "options": {
+      "a": "Trình Thủ trưởng CQT ban hành Quyết định kiểm tra tại trụ sở NNT",
+      "b": "Ban hành Thông báo lần 2 sau khi hết thời hạn giải trình thông báo lần 1",
+      "c": "Ấn định thuế",
+      "d": "Ra thông báo không kiểm tra tại trụ sở CQT, chuyển sang kiểm tra tại trụ sở NNT"
+    },
+    "answer": "Ban hành Thông báo lần 2 sau khi hết thời hạn giải trình thông báo lần 1"
+  },
+  {
+    "question": "Thực hiện kiểm tra hồ sơ thuế theo Ứng dụng hỗ trợ kiểm tra toàn bộ, đối với các hồ sơ có tổng điểm rủi ro cao, công chức kiểm tra thực hiện:",
+    "options": {
+      "a": "Ra Quyết định giao nhiệm vụ kiểm tra hồ sơ thuế tại trụ sở cơ quan thuế cho từng Tổ kiểm tra thuế",
+      "b": "Ghi nhận xét, báo cáo Lãnh đạo bộ phận kiểm tra thuế để ra Thông báo giải trình, bổ sung thông tin, tài liệu",
+      "c": "Lập danh sách trên ứng dụng để kiểm tra hồ sơ thuế tại trụ sở cơ quan thuế",
+      "d": "Cả 3 phương án trên đều đúng"
+    },
+    "answer": "Lập danh sách trên ứng dụng để kiểm tra hồ sơ thuế tại trụ sở cơ quan thuế"
+  },
+  {
+    "question": "Thực hiện kiểm tra hồ sơ thuế theo Kế hoạch được duyệt, đối với các hồ sơ có phát hiện dấu hiệu rủi ro, công chức kiểm tra thực hiện:",
+    "options": {
+      "a": "Trình Thủ trưởng CQT ban hành Quyết định giao nhiệm vụ kiểm tra hồ sơ thuế cho từng Tổ KT; Ra thông báo (lần 1) yêu cầu NNT giải trình, bổ sung thông tin tài liệu",
+      "b": "Lập danh sách NNT rủi ro cao để kiểm tra hồ sơ thuế tại trụ sở cơ quan thuế; Trình Thủ trưởng CQT ban hành Quyết định giao nhiệm vụ kiểm tra hồ sơ thuế cho từng Tổ KT; Ra thông báo (lần 1) yêu cầu NNT giải trình, bổ sung thông tin tài liệu",
+      "c": "Lập danh sách NNT rủi ro cao và trung bình để kiểm tra hồ sơ thuế tại trụ sở cơ quan thuế; Trình Thủ trưởng CQT ban hành Quyết định giao nhiệm vụ kiểm tra hồ sơ thuế cho từng Tổ KT; Ra thông báo (lần 1) yêu cầu NNT giải trình, bổ sung thông tin tài liệu",
+      "d": "Cả 3 phương án trên đều sai"
+    },
+    "answer": "Trình Thủ trưởng CQT ban hành Quyết định giao nhiệm vụ kiểm tra hồ sơ thuế cho từng Tổ KT; Ra thông báo (lần 1) yêu cầu NNT giải trình, bổ sung thông tin tài liệu"
+  },
+  {
+    "question": "Sau khi CQT ra Thông báo giải trình lần 1, NNT gửi Công văn giải trình nêu rõ NNT đã thực hiện kê khai bổ sung điều chỉnh số thuế đã khai sai đúng số CQT Thông báo CQT có thực hiện xử phạt vi phạm hành chính về hành vi khai sai tờ khai thuế không?",
+    "options": {
+      "a": "Có thực hiện xử phạt",
+      "b": "Không thực hiện xử phạt",
+      "c": "Có thực hiện xử phạt sau khi NNT gửi văn bản giải trình",
+      "d": "Yêu cầu NNT ký Biên bản vi phạm hành chính và thực hiện xử phạt"
+    },
+    "answer": "Không thực hiện xử phạt"
+  },
+  {
+    "question": "Đối với NNT thuộc trường hợp giám sát trọng điểm, tổ kiểm tra thực hiện thu thập thông tin, tài liệu, số liệu của người nộp thuế trên hệ thống thông tin ngành thuế và thực hiện phân tích như thế nào?",
+    "options": {
+      "a": "Phân tích, xác định mức độ rủi ro theo nội dung giám sát trọng điểm",
+      "b": "Phân tích các chỉ tiêu trên báo cáo tài chính, tờ khai thuế",
+      "c": "Phân tích mức độ tuân thủ, tình hình chấp hành và các vi phạm trong các năm gần nhất",
+      "d": "Cả 3 phương án trên đều đúng"
+    },
+    "answer": "Cả 3 phương án trên đều đúng"
+  },
+  {
+    "question": "Đối với NNT thuộc trường hợp giám sát trọng điểm, tổ kiểm tra thực hiện thu thập thông tin, tài liệu, số liệu của người nộp thuế trên hệ thống thông tin ngành thuế và thực hiện phân tích:",
+    "options": {
+      "a": "Phân tích, xác định mức độ rủi ro theo nội dung giám sát trọng điểm",
+      "b": "Phân tích các thông tin thu thập từ bên thứ ba",
+      "c": "Phân tích mức độ rủi ro của người nộp thuế, tình hình chấp hành và các vi phạm trong các năm gần nhất",
+      "d": "a và b đúng"
+    },
+    "answer": "a và b đúng"
+  },
+  {
+    "question": "Đối với hồ sơ khai thuế GTGT, theo 98/QĐ-TCT ngày 26/01/2024 của Tổng cục Thuế, thứ tự ưu tiên lựa chọn đối với HSKT có rủi ro cao không bao gồm:",
+    "options": {
+      "a": "Tỷ lệ \"Doanh thu hàng hóa, dịch vụ bán ra chịu thuế suất 0%/Tổng doanh thu hàng hóa, dịch vụ bán ra\" kỳ này so với kỳ trước.",
+      "b": "Tỷ lệ \"Doanh thu hàng hóa, dịch vụ bán ra chịu thuế suất 5%/Tổng doanh thu hàng hóa, dịch vụ bán ra\" kỳ này so với kỳ trước.",
+      "c": "Tỷ lệ \"Doanh thu hàng hóa, dịch vụ bán ra không chịu thuế/Tổng doanh thu hàng hóa, dịch vụ bán ra\" kỳ này so với kỳ trước.",
+      "d": "Tỷ lệ \"Thuế GTGT của hàng hóa, dịch vụ mua vào/Tổng giá trị hàng hóa, dịch vụ mua vào\" kỳ này so với kỳ trước."
+    },
+    "answer": "Tỷ lệ \"Doanh thu hàng hóa, dịch vụ bán ra chịu thuế suất 5%/Tổng doanh thu hàng hóa, dịch vụ bán ra\" kỳ này so với kỳ trước."
+  },
+  {
+    "question": "NNT đã được kiểm tra thuế và hoàn thành xử lý hồ sơ thuế theo quy định thì:",
+    "options": {
+      "a": "Được đưa ra khỏi danh sách giám sát trọng điểm và lập kế hoạch giám sát trọng điểm năm sau",
+      "b": "Được đưa ra khỏi danh sách giám sát trọng điểm.",
+      "c": "Vẫn tiếp tục giám sát trọng điểm nếu Thủ trưởng CQT có yêu cầu.",
+      "d": "Được đưa ra khỏi danh sách giám sát trọng điểm. Trừ trường hợp CQT có cơ sở cần GSTĐ để phục vụ yêu cầu QLT"
+    },
+    "answer": "Được đưa ra khỏi danh sách giám sát trọng điểm. Trừ trường hợp CQT có cơ sở cần GSTĐ để phục vụ yêu cầu QLT"
+  },
+  {
+    "question": "Định kỳ hàng tháng cơ quan thuế các cấp thực hiện gửi kết quả xử lý NNT thuộc trường hợp giám sát trọng điểm đã được kiểm tra về Tổng cục Thuế qua việc nhập kết quả vào hệ thống:",
+    "options": {
+      "a": "TPR",
+      "b": "TTR",
+      "c": "TPH",
+      "d": "TMS"
+    },
+    "answer": "TTR"
+  },
+  {
+    "question": "Hết thời hạn theo thông báo lần 2 của cơ quan thuế mà người nộp thuế không giải trình, bổ sung thông tin, tài liệu thì Tổ kiểm tra thực hiện:",
+    "options": {
+      "a": "Ấn định thuế",
+      "b": "Ban hành Quyết định kiểm tra thuế tại trụ sở của người nộp thuế",
+      "c": "Xây dựng kế hoạch thanh tra, kiểm tra tại trụ sở người nộp thuế theo nguyên tắc quản lý rủi ro",
+      "d": "Xác minh địa điểm đăng ký kinh doanh"
+    },
+    "answer": "Xác minh địa điểm đăng ký kinh doanh"
+  },
+  {
+    "question": "Trường hợp khi cơ quan thuế ban hành thông báo lần 1, lần 2 mà người nộp thuế có văn bản đề nghị hoãn thời gian giải trình bổ sung thông tin tài liệu vì lý do bất khả kháng thì:",
+    "options": {
+      "a": "Tổ kiểm tra trình, báo cáo Lãnh đạo bộ phận kiểm tra thuế trình Thủ trưởng cơ quan thuế quyết định việc hoãn thời gian giải trình bổ sung thông tin tài liệu trên cơ sở thực tế lý do bất khả kháng.",
+      "b": "Tổ kiểm tra trình, báo cáo Lãnh đạo bộ phận kiểm tra thuế trình Thủ trưởng cơ quan thuế quyết định về việc NNT không giải trình bổ sung thông tin tài liệu trên cơ sở thực tế lý do bất khả kháng.",
+      "c": "Tổ kiểm tra xem xét, báo cáo Lãnh đạo bộ phận kiểm tra thuế trình Thủ trưởng cơ quan thuế quyết định việc hoãn thời gian giải trình bổ sung thông tin tài liệu trên cơ sở thực tế lý do bất khả kháng.",
+      "d": "Tổ kiểm tra trình vẫn tiếp tục thực hiện kiểm tra theo quy trình như đối với trường hợp NNT không giải trình bổ sung thông tin tài liệu"
+    },
+    "answer": "Tổ kiểm tra xem xét, báo cáo Lãnh đạo bộ phận kiểm tra thuế trình Thủ trưởng cơ quan thuế quyết định việc hoãn thời gian giải trình bổ sung thông tin tài liệu trên cơ sở thực tế lý do bất khả kháng."
+  },
+  {
+    "question": "Sau khi ra Thông báo giải trình lần 1, NNT đã giải trình nhưng chưa đủ căn cứ chứng minh nội dung khai thuế là chính xác, Tổ kiểm tra thực hiện:",
+    "options": {
+      "a": "Lập biên bản xử phạt vi phạm hành chính",
+      "b": "Xác minh địa điểm đăng ký kinh doanh",
+      "c": "Ban hành Quyết định kiểm tra thuế tại trụ sở của người nộp thuế",
+      "d": "Ban hành Thông báo lần 2 sau khi hết thời hạn giải trình thông báo lần 1"
+    },
+    "answer": "Ban hành Thông báo lần 2 sau khi hết thời hạn giải trình thông báo lần 1"
+  },
+  {
+    "question": "Thông tin của NNT có thể thu thập được qua:",
+    "options": {
+      "a": "Khai thác các thông tin từ cơ sở dữ liệu của cơ quan thuế như thông tin chung về NNT, thông tin về tình tuân thủ pháp luật thuế, thông tin về số liệu báo cáo kê khai của NNT...",
+      "b": "Khai thác thông tin từ việc xác minh địa điểm đăng ký kinh doanh",
+      "c": "Sử dụng các nguồn thông tin từ bên ngoài bao gồm thông tin từ các phương tiện thông tin đại chúng, thông tin thị trường, thông tin từ cơ sở dữ liệu của các cơ quan chức năng liên quan đến NNT...",
+      "d": "Cả a và c đều đúng"
+    },
+    "answer": "Cả a và c đều đúng"
+  },
+  {
+    "question": "Đối với hồ sơ khai thuế TNDN, theo 98/QĐ-TCT ngày 26/01/2024 của Tổng cục Thuế, thứ tự ưu tiên lựa chọn đối với HSKT có rủi ro cao không bao gồm:",
+    "options": {
+      "a": "Tỷ lệ \"Tổng các khoản giảm trừ doanh thu/Doanh thu bán hàng và cung cấp dịch vụ\" kỳ này so với kỳ trước.",
+      "b": "Tỷ lệ \"Người mua trả tiền trước cuối kỳ/Doanh thu bán hàng và cung cấp dịch vụ\" kỳ này so với kỳ trước.",
+      "c": "Tỷ lệ \"Phải trả người lao động/Tổng chi phí\" kỳ này so với kỳ trước.",
+      "d": "Tỷ lệ \"Tổng các khoản dự phòng cuối kỳ/Tổng chi phí\" kỳ này so với kỳ trước."
+    },
+    "answer": "Tỷ lệ \"Phải trả người lao động/Tổng chi phí\" kỳ này so với kỳ trước."
+  },
+  {
+    "question": "Khai thác các thông tin về đăng ký thuế của NNT từ cơ sở dữ liệu của cơ quan thuế tại các ứng dụng:",
+    "options": {
+      "a": "TMS",
+      "b": "TINCC",
+      "c": "TTR",
+      "d": "Cả a và b"
+    },
+    "answer": "Cả a và b"
+  },
+  {
+    "question": "Khai thác các thông tin về quản lý kê khai và nộp thuế của doanh nghiệp từ cơ sở dữ liệu của cơ quan thuế tại các ứng dụng:",
+    "options": {
+      "a": "QLT",
+      "b": "QCT",
+      "c": "TPH",
+      "d": "TINC"
+    },
+    "answer": "QLT"
+  },
+  {
+    "question": "Khai thác các thông tin về quản lý kê khai và nộp thuế của hộ kinh doanh từ cơ sở dữ liệu của cơ quan thuế tại các ứng dụng:",
+    "options": {
+      "a": "QLAC",
+      "b": "QCT",
+      "c": "TMS",
+      "d": "Cả b và c"
+    },
+    "answer": "Cả b và c"
+  },
+  {
+    "question": "Đối với hồ sơ khai thuế TTĐB, theo 98/QĐ-TCT ngày 26/01/2024 của Tổng cục Thuế, thứ tự ưu tiên lựa chọn đối với HSKT có rủi ro cao gồm:",
+    "options": {
+      "a": "Tỷ lệ \"Doanh thu bán (đã bao gồm thuế GTGT) hàng hóa, dịch vụ không chịu thuế TTĐB/Tổng doanh thu hàng hóa, dịch vụ bán ra\" kỳ này so với kỳ trước.",
+      "b": "Tỷ lệ \"Thuế TTĐB được khấu trừ ở khâu nhập khẩu/Tổng số thuế TTĐB phải nộp\" kỳ này so với kỳ trước.",
+      "c": "Chênh lệch không được khấu trừ giữa số thuế TTĐB đã nộp ở khâu nhập khẩu với số thuế TTĐB bán ra trong nước.",
+      "d": "Tất cả đều đúng"
+    },
+    "answer": "Chênh lệch không được khấu trừ giữa số thuế TTĐB đã nộp ở khâu nhập khẩu với số thuế TTĐB bán ra trong nước."
+  },
+  {
+    "question": "Thu thập thông tin từ quá trình phân tích, tự kết quả kiểm tra, thanh tra thuế tại ứng dụng:",
+    "options": {
+      "a": "QLT",
+      "b": "BCTC",
+      "c": "TTR",
+      "d": "QLAC"
+    },
+    "answer": "TTR"
+  },
+  {
+    "question": "Chấm điểm rủi ro hồ sơ khai thuế để lập kế hoạch kiểm tra tại trụ sở CQT từ ứng dụng:",
+    "options": {
+      "a": "TPR",
+      "b": "BCTC",
+      "c": "TINC",
+      "d": "iNTK"
+    },
+    "answer": "TPR"
+  },
+  {
+    "question": "Sử dụng các nguồn thông tin từ bên ngoài để thu thập thông tin NNT bao gồm:",
+    "options": {
+      "a": "Nguồn thông tin từ các cơ quan như báo chí; Các văn bản của các cơ quan nhà nước; Các dữ liệu được công bố chính thức trên trang web của các cơ quan tổ chức;",
+      "b": "Từ các nguồn thông tin qua hệ thống văn bản đi đến giữa cơ quan thuế với các cơ quan có mối quan hệ phối hợp với cơ quan thuế (Công an, Hải quan, Kế hoạch đầu tư, Quản lý thị trường, Ngân hàng...)",
+      "c": "Nguồn thông tin từ các cơ quan như báo chí; Các văn bản của các cơ quan nhà nước; Các dữ liệu được công bố chính thức trên trang web của các cơ quan tổ chức; Từ các nguồn thông tin qua hệ thống văn bản đi đến giữa cơ quan thuế với các cơ quan có mối quan hệ phối hợp với cơ quan thuế (Công an, Hải quan, Kế hoạch đầu tư, Quản lý thị trường, Ngân hàng...); từ cơ quan thuế địa phương khác.",
+      "d": "Cả a và b"
+    },
+    "answer": "Cả a và b"
+  },
+  {
+    "question": "Các thông tin của NNT sau khi được thu thập sẽ được xử lý như thế nào?",
+    "options": {
+      "a": "Sắp xếp, phân tích các dữ liệu thu thập được từ các kênh và nguồn thông tin một cách khoa học, chính xác, khách quan. Trên cơ sở các số liệu thu thập được lập Bản nhận xét Hồ sơ khai thuế hoặc tiến hành phân tích chuyên sâu theo các quy trình quản lý thuế nhằm nhận định rủi ro trong quản lý thuế, đưa ra các vấn đề trọng tâm, trọng điểm trên hồ sơ khai thuế.",
+      "b": "Nhập toàn bộ thông tin vào hệ thống TMS để khai thác khi cần thiết",
+      "c": "Cả a và b đều đúng",
+      "d": "Cả a và b đều sai"
+    },
+    "answer": "Sắp xếp, phân tích các dữ liệu thu thập được từ các kênh và nguồn thông tin một cách khoa học, chính xác, khách quan. Trên cơ sở các số liệu thu thập được lập Bản nhận xét Hồ sơ khai thuế hoặc tiến hành phân tích chuyên sâu theo các quy trình quản lý thuế nhằm nhận định rủi ro trong quản lý thuế, đưa ra các vấn đề trọng tâm, trọng điểm trên hồ sơ khai thuế."
+  },
+  {
+    "question": "Trong quá trình thực hiện kiểm tra tại trụ sở CQT, các thông tin của NNT sẽ được xử lý như thế nào?",
+    "options": {
+      "a": "Phân tích, phân loại thông tin theo các nguyên tắc và phương pháp nhất định, trên cơ sở đó đưa ra các biện pháp giải quyết công việc.",
+      "b": "Trên cơ sở phân tích, đưa ra các giải pháp, phương án cho các quyết định quản lý dưới các hình thức kiến nghị, đề xuất giải quyết, ban hành các văn bản yêu cầu NNT giải trình, chứng minh hoặc yêu cầu khai điều chỉnh bổ sung số liệu khai thuế.",
+      "c": "Cả a và b đều đúng",
+      "d": "Cả a và b đều sai"
+    },
+    "answer": "Cả a và b đều đúng"
+  },
+  {
+    "question": "Tháng 1/2023, đơn vị có số thuế GTGT được khấu trừ chuyển kỳ sau tại chỉ tiêu [43] là 1,6 tỷ đồng. Đến tháng 2/2023, đơn vị phát hiện ra 1 hóa đơn đầu vào bỏ sót là 200 tr.đ, đơn vị thực hiện kê khai tờ khai thuế GTGT bổ sung lần 1 với số thuế được khấu trừ chuyển kỳ sau là 1,8 tỷ đồng. Tờ khai thuế tháng 2/2023, đơn vị kê khai thế nào là đúng?",
+    "options": {
+      "a": "Tiểu [22]: 1,8 tỷ đồng",
+      "b": "Chỉ tiêu [22]: 1,6 tỷ đồng; chỉ tiêu [38]: 200 tr.đ",
+      "c": "Tiểu [22]: 1,6 tỷ đồng; chỉ tiêu [37]: 200 tr.đ",
+      "d": "Tiểu [22]: 1,8 tỷ đồng, chỉ tiêu [38]: 200 tr.đ"
+    },
+    "answer": "Chỉ tiêu [22]: 1,6 tỷ đồng; chỉ tiêu [38]: 200 tr.đ"
+  },
+  {
+    "question": "Tháng 1/2023, đơn vị có số thuế GTGT được khấu trừ chuyển kỳ sau tại chỉ tiêu [43] là 250 tr.đ. Đến tháng 2/2023, đơn vị phát hiện ra 1 hóa đơn đầu ra bỏ sót thuế là 500 tr.đ, đơn vị thực hiện kê khai tờ khai thuế GTGT bổ sung lần 1 làm tăng số thuế GTGT đầu ra. Tờ khai thuế tháng 2/2023, đơn vị kê khai thế nào là đúng?",
+    "options": {
+      "a": "Chỉ tiêu [38]: 250 tr.đ",
+      "b": "Chỉ tiêu [38]: 500 tr.đ",
+      "c": "Chỉ tiêu [37]: 250 tr.đ",
+      "d": "Chỉ tiêu [37]: 500 tr.đ"
+    },
+    "answer": "Chỉ tiêu [37]: 250 tr.đ"
+  },
+  {
+    "question": "Năm 2022, cá nhân X có các nguồn thu nhập sau:\n- Tại Trường ĐH A (nơi cá nhân X có hợp đồng lao động), thu nhập là 500 triệu đồng.\n- Tại Trường ĐH B cá nhân X có thu nhập từ hoạt động dạy thêm là: 100 triệu đồng, đã khấu trừ thuế TNCN: 10 triệu đồng.\n- Tại trường ĐH C cá nhân X có thu nhập từ hoạt động chấm thi là 1 triệu đồng, trường ĐH C không khấu trừ thuế TNCN do khoản thu nhập này dưới 2 triệu đồng. Vậy trong trường hợp này cá nhân X có ủy quyền quyết toán cho trường ĐH A được không và vì sao?",
+    "options": {
+      "a": "Thuộc đối tượng ủy quyền quyết toán",
+      "b": "Được ủy quyền quyết toán cho phần thu nhập chính tại trường ĐH A",
+      "c": "Không được ủy quyền quyết toán do có thu nhập tại trường ĐH C chưa khấu trừ thuế",
+      "d": "Được ủy quyền quyết toán cho phần thu nhập tại cả 2 trường ĐH"
+    },
+    "answer": "Không được ủy quyền quyết toán do có thu nhập tại trường ĐH C chưa khấu trừ thuế"
+  },
+  {
+    "question": "NNT đăng ký NPT là cháu ruột đang ở nhờ nhà mình (có đăng ký tạm trú) để giảm trừ gia cảnh khi xác định nghĩa vụ thuế TNCN. Vậy trong trường hợp nào việc đăng ký NPT này là đúng?",
+    "options": {
+      "a": "Nếu người cháu này dưới độ tuổi lao động, không còn cha, mẹ, anh, chị ruột nuôi dưỡng",
+      "b": "Nếu người cháu này trong độ tuổi lao động nhưng bị khuyết tật và có thu nhập bình quân tháng dưới 1 triệu đồng/tháng, không còn cha, mẹ, anh, chị ruột nuôi dưỡng",
+      "c": "Cả a và b đều đúng",
+      "d": "Cả a và b đều sai"
+    },
+    "answer": "Cả a và b đều đúng"
+  },
+  {
+    "question": "Trong năm quyết toán 2021, NNT có nhiều nguồn thu nhập đã được các tổ chức chi trả tạm khấu trừ và cung cấp chứng từ khấu trừ với tổng số thuế là 50 triệu đồng, mặt khác cũng có 1 số nguồn thu nhập mà tổ chức chi trả chưa tạm khấu trừ thuế nên NNT đã tạm tính bằng 10% thu nhập nhận được và tự nộp vào NSNN là 20 triệu đồng. Khi thực hiện quyết toán thuế năm 2021, NNT phải khai báo về số đã nộp, đã được khấu trừ trong năm 2021 như thế nào cho đúng?",
+    "options": {
+      "a": "Kê khai toàn bộ số thuế đã nộp, đã khấu trừ là 70 triệu đồng vào chỉ tiêu số [35] trên Tờ khai quyết toán thuế TNCN mẫu số 02/QTT-TNCN ban hành kèm theo Thông tư số 80/2021/TT-BTC ngày 29/9/2021 của BTC",
+      "b": "Kê khai toàn bộ số thuế đã nộp, đã khấu trừ là 70 triệu đồng vào chỉ tiêu số [34] trên Tờ khai quyết toán thuế TNCN mẫu số 02/QTT-TNCN ban hành kèm theo Thông tư số 80/2021/TT-BTC ngày 29/9/2021 của BTC",
+      "c": "Kê khai 50 triệu đồng vào chỉ tiêu số [34] và kê khai 20 triệu đồng vào chỉ tiêu [35] Trên tờ khai quyết toán thuế TNCN mẫu số 02/QTT-TNCN ban hành kèm theo Thông tư số 80/2021/TT-BTC ngày 29/9/2021 của BTC",
+      "d": "Kê khai 20 triệu đồng vào chỉ tiêu số [34] và kê khai 50 triệu đồng vào chỉ tiêu [35] Trên tờ khai quyết toán thuế TNCN mẫu số 02/QTT-TNCN ban hành kèm theo Thông tư số 80/2021/TT-BTC ngày 29/9/2021 của BTC"
+    },
+    "answer": "Kê khai 50 triệu đồng vào chỉ tiêu số [34] và kê khai 20 triệu đồng vào chỉ tiêu [35] Trên tờ khai quyết toán thuế TNCN mẫu số 02/QTT-TNCN ban hành kèm theo Thông tư số 80/2021/TT-BTC ngày 29/9/2021 của BTC"
+  },
+  {
+    "question": "Nghị định 70/2025/NĐ-CP có hiệu lực từ ngày nào?",
+    "options": {
+      "a": "01/01/2025",
+      "b": "01/05/2025",
+      "c": "01/06/2025",
+      "d": "01/07/2025"
+    },
+    "answer": "01/06/2025"
+  },
+  {
+    "question": "Nghị định 70/2025/NĐ-CP sửa đổi bổ sung Nghị định nào trước đó?",
+    "options": {
+      "a": "123/2020/NĐ-CP",
+      "b": "123/2021/NĐ-CP",
+      "c": "132/2020/NĐ-CP",
+      "d": "132/2021/NĐ-CP"
+    },
+    "answer": "123/2020/NĐ-CP"
+  },
+  {
+    "question": "Thông tư 32/2025/TT-BTC có hiệu lực từ ngày nào?",
+    "options": {
+      "a": "01/01/2025",
+      "b": "01/05/2025",
+      "c": "01/06/2025",
+      "d": "01/07/2025"
+    },
+    "answer": "01/06/2025"
+  },
+  {
+    "question": "Thông tư 32/2025/TT-BTC thay thế thông tư nào trước đó",
+    "options": {
+      "a": "78/2020/TT-BTC",
+      "b": "78/2021/TT-BTC",
+      "c": "78/2022/TT-BTC",
+      "d": "78/2023/TT-BTC"
+    },
+    "answer": "78/2021/TT-BTC"
+  },
+  {
+    "question": "Hộ, cá nhân kinh doanh có doanh thu thuộc lĩnh vực bán hàng hóa, cung cấp dịch vụ trực tiếp đến người tiêu dùng sẽ bắt buộc sử dụng HĐĐT khởi tạo từ máy tính tiền có kết nối chuyển dữ liệu với cơ quan thuế khi có doanh thu từ",
+    "options": {
+      "a": "200 triệu đồng/Năm",
+      "b": "500 triệu đồng/Năm",
+      "c": "1 tỷ đồng/Năm",
+      "d": "2 tỷ đồng/Năm"
+    },
+    "answer": "1 tỷ đồng/Năm"
+  },
+  {
+    "question": "Theo Nghị định 70/2025/NĐ-CP, Trường hợp phát hiện hóa đơn điện tử đã lập sai người nộp thuế xử lý như thế nào là không đúng quy định",
+    "options": {
+      "a": "Người bán thực hiện thông báo với cơ quan thuế về hóa đơn điện tử đã lập sai theo Mẫu số 04/SS-HĐĐT",
+      "b": "Người bán lập hóa đơn điện tử điều chỉnh hóa đơn đã lập sai",
+      "c": "Người bán lập hóa đơn điện tử mới thay thế cho hóa đơn điện tử lập sai",
+      "d": "Người bán hủy hóa đơn điện tử lập sai và xuất hoá đơn mới"
+    },
+    "answer": "Người bán hủy hóa đơn điện tử lập sai và xuất hoá đơn mới"
+  },
+  {
+    "question": "Trường hợp cá nhân sử dụng chứng từ khấu trừ thuế thu nhập cá nhân điện tử theo quy định tại Nghị định số 70/2025/NĐ-CP, nếu phát hiện chứng từ khấu trừ thuế thu nhập cá nhân đã lập theo các quy định trước đây bị sai thì xử lý như thế nào",
+    "options": {
+      "a": "Lập chứng từ khấu trừ thuế thu nhập cá nhân theo quy định cũ cho chứng từ khấu trừ thuế thu nhập cá nhân đã lập sai.",
+      "b": "Lập chứng từ khấu trừ thuế thu nhập cá nhân điện tử mới thay thế cho chứng từ khấu trừ thuế thu nhập cá nhân đã lập sai.",
+      "c": "Lập thư xác nhận thu nhập cho cá nhân có chứng từ khấu trừ thuế bị sai sót",
+      "d": "Cả 3 đáp án trên đều đúng"
+    },
+    "answer": "Lập chứng từ khấu trừ thuế thu nhập cá nhân điện tử mới thay thế cho chứng từ khấu trừ thuế thu nhập cá nhân đã lập sai."
+  },
+  {
+    "question": "Sau đây câu nào không đúng",
+    "options": {
+      "a": "Thời điểm lập hóa đơn của hoạt động kinh doanh bảo hiểm là thời điểm ghi nhận doanh thu bảo hiểm theo quy định của pháp luật về kinh doanh bảo hiểm",
+      "b": "Đối với hoạt động kinh doanh vé xổ số truyền thống, xổ số biết kết quả ngay (vé xổ số) theo hình thức bán vé số in sẵn đủ mệnh giá cho khách hàng thì sau khi thu hồi vé xổ số không tiêu thụ hết và chậm nhất là trước khi mở thưởng của kỳ tiếp theo, doanh nghiệp kinh doanh xổ số lập 01 hóa đơn giá trị gia tăng điện tử có mã của cơ quan thuế cho từng đại lý là tổ chức, cá nhân cho vé số đã được bán trong kỳ gửi cơ quan thuế cấp mã cho hóa đơn.",
+      "c": "Thời điểm lập hóa đơn đối với hoạt động cho vay được xác định theo kỳ hạn thu lãi tại hợp đồng tín dụng giữa tổ chức tín dụng và khách hàng đi vay, trường hợp đến kỳ hạn thu lãi không thu được và tổ chức tín dụng theo dõi ngoại bảng theo quy định pháp luật về tín dụng thì thời điểm lập hóa đơn là thời điểm thu được tiền lãi vay của khách hàng. Trường hợp trả lãi trước hạn theo hợp đồng tín dụng thì thời điểm lập hóa đơn là thời điểm thu lãi trước hạn",
+      "d": "Đối với hoạt động kinh doanh casino và trò chơi điện tử có thưởng, thời điểm lập hóa đơn điện tử chậm nhất là 02 ngày kể từ thời điểm kết thúc ngày xác định doanh thu, đồng thời doanh nghiệp kinh doanh casino và trò chơi điện tử có thưởng chuyển dữ liệu ghi nhận số tiền thu được (do đổi đồng tiền quy ước cho người chơi tại quầy, tại bàn chơi và số tiền thu tại máy trò chơi điện tử có thưởng) trừ đi số tiền trả lại cho người chơi (do người chơi trả lại đồng tiền quy ước cho người chơi không sử dụng hết) theo Mẫu 01/TH-DT Phụ lục IA ban hành kèm theo Nghị định này đến cơ quan thuế cùng thời điểm chuyển dữ liệu hóa đơn điện tử. Ngày xác định doanh thu là khoảng thời gian từ 0 giờ 00 phút đến 23 giờ 59 phút cùng ngày."
+    },
+    "answer": "Đối với hoạt động kinh doanh casino và trò chơi điện tử có thưởng, thời điểm lập hóa đơn điện tử chậm nhất là 02 ngày kể từ thời điểm kết thúc ngày xác định doanh thu, đồng thời doanh nghiệp kinh doanh casino và trò chơi điện tử có thưởng chuyển dữ liệu ghi nhận số tiền thu được (do đổi đồng tiền quy ước cho người chơi tại quầy, tại bàn chơi và số tiền thu tại máy trò chơi điện tử có thưởng) trừ đi số tiền trả lại cho người chơi (do người chơi trả lại đồng tiền quy ước cho người chơi không sử dụng hết) theo Mẫu 01/TH-DT Phụ lục IA ban hành kèm theo Nghị định này đến cơ quan thuế cùng thời điểm chuyển dữ liệu hóa đơn điện tử. Ngày xác định doanh thu là khoảng thời gian từ 0 giờ 00 phút đến 23 giờ 59 phút cùng ngày."
+  },
+  {
+    "question": "Thời điểm lập hóa đơn đối với bán hàng hóa (bao gồm cả bán, chuyển nhượng tài sản công và bán hàng dự trữ quốc gia) là:",
+    "options": {
+      "a": "Thời điểm ký hợp đồng mua bán hàng hóa",
+      "b": "Thời điểm xuất hàng khỏi kho giao cho khách hàng",
+      "c": "Thời điểm hàng đang đi trên đường giao cho khách hàng",
+      "d": "Thời điểm chuyển giao quyền sở hữu hoặc quyền sử dụng hàng hóa cho người mua, không phân biệt đã thu được tiền hay chưa thu được tiền."
+    },
+    "answer": "Thời điểm chuyển giao quyền sở hữu hoặc quyền sử dụng hàng hóa cho người mua, không phân biệt đã thu được tiền hay chưa thu được tiền."
+  },
+  {
+    "question": "Thời điểm lập hóa đơn đối với xuất khẩu hàng hóa (bao gồm cả gia công xuất khẩu) là:",
+    "options": {
+      "a": "Do người bán tự xác định nhưng chậm nhất không quá ngày làm việc tiếp theo kể từ ngày hàng hóa được thông quan theo quy định pháp luật về hải quan.",
+      "b": "Thời điểm làm thủ tục hải quan",
+      "c": "Thời điểm hàng hóa làm thủ tục nhập khẩu tại nước nhập khẩu",
+      "d": "Thời điểm hàng đã đến kho của người mua tại nước nhập khẩu"
+    },
+    "answer": "Do người bán tự xác định nhưng chậm nhất không quá ngày làm việc tiếp theo kể từ ngày hàng hóa được thông quan theo quy định pháp luật về hải quan."
+  },
+  {
+    "question": "Trường hợp người cung cấp dịch vụ có thu tiền trước hoặc trong khi cung cấp dịch vụ thì thời điểm lập hóa đơn là:",
+    "options": {
+      "a": "Thời điểm do người bán tự xác định nhưng chậm nhất không quá thời điểm hoàn thành cung ứng dịch vụ",
+      "b": "Thời điểm thu tiền (không bao gồm trường hợp thu tiền đặt cọc hoặc tạm ứng để đảm bảo thực hiện hợp đồng cung cấp các dịch vụ: Kế toán, kiểm toán, tư vấn tài chính, thuế; thẩm định giá; khảo sát, thiết kế kỹ thuật; tư vấn giám sát; lập dự án đầu tư xây dựng).",
+      "c": "Thời điểm người mua trả toàn bộ số tiền tương ứng dịch vụ cung cấp cho người bán",
+      "d": "Thời điểm người sử dụng dịch vụ yêu cầu người bán xuất hóa đơn"
+    },
+    "answer": "Thời điểm thu tiền (không bao gồm trường hợp thu tiền đặt cọc hoặc tạm ứng để đảm bảo thực hiện hợp đồng cung cấp các dịch vụ: Kế toán, kiểm toán, tư vấn tài chính, thuế; thẩm định giá; khảo sát, thiết kế kỹ thuật; tư vấn giám sát; lập dự án đầu tư xây dựng)."
+  },
+  {
+    "question": "Theo quy định tại Nghị định 70/2025/NĐ-CP, trường hợp hóa đơn đã lập có sai về tên, địa chỉ của người mua nhưng không sai mã số thuế, các nội dung khác không sai thì người bán xử lý như thế nào?",
+    "options": {
+      "a": "Thông báo cho người mua về việc hóa đơn đã lập sai và phải lập lại hóa đơn mới theo quy định.",
+      "b": "Thông báo cho người mua về việc hóa đơn đã lập sai và không phải lập lại hóa đơn. Người bán thực hiện thông báo với cơ quan thuế về hóa đơn điện tử đã lập sai theo Mẫu số 04/SS-HĐĐT Phụ lục IA ban hành kèm theo Nghị định này.",
+      "c": "Thông báo cho người mua về việc hóa đơn đã lập sai và xuất hóa đơn điều chỉnh hóa đơn sai sót",
+      "d": "Thông báo cho người mua về việc hóa đơn đã lập sai và xuất hóa đơn thay thế hóa đơn sai sót"
+    },
+    "answer": "Thông báo cho người mua về việc hóa đơn đã lập sai và không phải lập lại hóa đơn. Người bán thực hiện thông báo với cơ quan thuế về hóa đơn điện tử đã lập sai theo Mẫu số 04/SS-HĐĐT Phụ lục IA ban hành kèm theo Nghị định này."
+  },
+  {
+    "question": "Tiêu chí nào sau đây dùng để rà soát rủi ro hóa đơn của người nộp thuế",
+    "options": {
+      "a": "Tỷ lệ giá trị mua vào của doanh nghiệp có trạng thái 03, 05, 06",
+      "b": "Tỷ lệ giá trị bán ra cho các doanh nghiệp có trạng thái 03, 05, 06",
+      "c": "Tỷ lệ giá trị bán ra chia cho tổng giá trị mua vào và hàng tồn kho",
+      "d": "Cả 3 đáp án trên"
+    },
+    "answer": "Cả 3 đáp án trên"
+  },
+  {
+    "question": "Ứng dụng nào không phải ứng dụng của cơ quan thuế:",
+    "options": {
+      "a": "hddtcbt.gdt.gov.vn",
+      "b": "hddtbaocao.gdt.gov.vn",
+      "c": "kth.gdt.gov.vn",
+      "d": "hoadon.gdt.gov.vn"
+    },
+    "answer": "hoadon.gdt.gov.vn"
+  },
+  {
+    "question": "Cục Thuế đã triển khai tiêu chí gì trong công tác quản lý rủi ro hóa đơn",
+    "options": {
+      "a": "Hệ số K",
+      "b": "Chênh lệch dữ liệu hóa đơn điện tử và tờ khai",
+      "c": "Cả 2 đáp án đều sai",
+      "d": "Cả 2 đáp án đều đúng"
+    },
+    "answer": "Cả 2 đáp án đều đúng"
+  },
+  {
+    "question": "Tiêu chí rủi ro nào sau đây thuộc 9 tiêu chí đánh giá rủi ro của Thuế thành phố Hà Nội đã triển khai",
+    "options": {
+      "a": "Đại diện pháp luật của doanh nghiệp (00) đồng thời là đại diện pháp luật của doanh nghiệp (06) có trạng thái không hoạt động tại địa chỉ đã đăng ký",
+      "b": "Đại diện pháp luật của doanh nghiệp (00) đồng thời là đại diện pháp luật của doanh nghiệp có trạng thái tạm ngừng nghỉ (05)",
+      "c": "Đại diện pháp luật của doanh nghiệp (00) đồng thời là đại diện pháp luật của doanh nghiệp có trạng thái đang làm thủ tục giải thể (03)",
+      "d": "Đại diện pháp luật của doanh nghiệp đồng thời là đại diện pháp luật của doanh nghiệp có trạng thái đang làm thủ tục xác minh địa điểm kinh doanh (09)"
+    },
+    "answer": "Đại diện pháp luật của doanh nghiệp (00) đồng thời là đại diện pháp luật của doanh nghiệp (06) có trạng thái không hoạt động tại địa chỉ đã đăng ký"
+  },
+  {
+    "question": "Chức năng cảnh báo sử dụng HĐĐT trên ứng dụng quản lý HĐĐT bắt đầu triển khai hàng ngày từ ngày nào?",
+    "options": {
+      "a": "01/04/2025",
+      "b": "10/04/2024",
+      "c": "01/07/2025",
+      "d": "05/04/2024"
+    },
+    "answer": "10/04/2024"
+  },
+  {
+    "question": "Tại chức năng Danh sách cảnh báo sử dụng hóa đơn điện tử, Hệ số K mặc định là:",
+    "options": {
+      "a": "Là ngưỡng cảnh báo được Cục thuế xác định và cập nhật vào ứng dụng theo từng thời kỳ và ngành nghề kinh doanh chính của NNT",
+      "b": "Là giá trị được ứng dụng tính toán dựa trên Tổng giá trị HHDV bán ra chia cho Giá trị Hàng tồn kho kỳ liền trước và Tổng giá trị HHDV mua vào bao gồm tổng giá trị Hàng hóa nhập khẩu",
+      "c": "Là giá trị được ứng dụng tính toán dựa trên Tổng giá trị HHDV bán ra chia cho Giá trị Hàng tồn kho kỳ liền trước và Tổng giá trị HHDV mua vào",
+      "d": "Là giá trị được ứng dụng tính toán dựa trên Tổng giá trị HHDV bán ra chia cho Tổng giá trị HHDV mua vào"
+    },
+    "answer": "Là ngưỡng cảnh báo được Cục thuế xác định và cập nhật vào ứng dụng theo từng thời kỳ và ngành nghề kinh doanh chính của NNT"
+  },
+  {
+    "question": "Tại Chức năng Xử lý danh sách NNT thuộc diện giám sát, ngày giám sát mặc định là ngày nào?",
+    "options": {
+      "a": "Mặc định là ngày hiện tại – 1",
+      "b": "Mặc định là ngày hiện tại",
+      "c": "Mặc định là ngày hiện tại – 2",
+      "d": "Mặc định là ngày hiện tại – 3"
+    },
+    "answer": "Mặc định là ngày hiện tại – 1"
+  },
+  {
+    "question": "Khi báo cáo kết quả xử lý chênh lệch dữ liệu tờ khai và hóa đơn điện tử, thực hiện upload cả file dữ liệu chi tiết lên ứng dụng tại chức năng “1. Nhận file báo cáo chi tiết kết quả thực hiện đối chiếu theo tờ khai tương ứng” để hoàn thành kỳ báo cáo.",
+    "options": {
+      "a": "1 lần trước ngày 15 hàng tháng",
+      "b": "1 lần trước ngày 20 hàng tháng",
+      "c": "1 lần trước ngày 5 hàng tháng",
+      "d": "1 lần trước ngày 25 hàng tháng"
+    },
+    "answer": "1 lần trước ngày 15 hàng tháng"
+  },
+  {
+    "question": "Tra cứu dữ liệu cá nhân đôn đốc phải thực hiện quyết toán thuế TNCN nằm tại chức năng nào trên TMS",
+    "options": {
+      "A": "3.2.4.1",
+      "B": "3.2.4.2",
+      "C": "3.2.4.3",
+      "D": "3.2.4.4"
+    },
+    "answer": "3.2.4.3"
+  },
+  {
+    "question": "Tra cứu các nguồn thu nhập trong năm của cá nhân nằm tại chức năng nào trên TMS",
+    "options": {
+      "A": "3.9.4.1",
+      "B": "3.9.4.2",
+      "C": "3.9.4.3",
+      "D": "3.9.4.4"
+    },
+    "answer": "3.9.4.2"
+  },
+  {
+    "question": "Tra cứu và Đối chiếu dữ liệu tổng hợp quyết toán nằm tại chức năng nào trên TMS",
+    "options": {
+      "A": "3.2.4.1",
+      "B": "3.2.4.2",
+      "C": "3.2.4.3",
+      "D": "3.2.4.4"
+    },
+    "answer": "3.2.4.2"
+  },
+  {
+    "question": "Tra cứu tờ khai nằm tại chức năng nào trên TMS",
+    "options": {
+      "A": "3. 2. 6. 1",
+      "B": "3. 2. 6. 2",
+      "C": "3. 2. 6. 3",
+      "D": "3. 2. 6. 4"
+    },
+    "answer": "3. 2. 6. 1"
+  },
+  {
+    "question": "Cán bộ có thể tra cứu cá nhân đã nộp tờ khai quyết toán thuế TNCN tại cơ quan thuế khác không?",
+    "options": {
+      "A": "Có thể",
+      "B": "Không thể"
+    },
+    "answer": "Có thể"
+  },
+  {
+    "question": "Tra cứu Danh sách chứng từ tại chức năng nào trên TMS",
+    "options": {
+      "A": "8. 9. 1. 1",
+      "B": "8. 9. 1. 2",
+      "C": "8. 9. 1. 3",
+      "D": "8. 9. 1. 4"
+    },
+    "answer": "8. 9. 1. 4"
+  },
+  {
+    "question": "Tra cứu thông tin tổng quan NNT tại chức năng nào trên TMS",
+    "options": {
+      "A": "10.1.1",
+      "B": "10.1.2",
+      "C": "10.1.3",
+      "D": "10.1.4"
+    },
+    "answer": "10.1.2"
+  },
+  {
+    "question": "Tra cứu thông tin người phụ thuộc tại chức năng nào trên TMS",
+    "options": {
+      "A": "2.2.7",
+      "B": "2.7.2",
+      "C": "7.2.7",
+      "D": "7.7.2"
+    },
+    "answer": "2.7.2"
+  },
+  {
+    "question": "Trường hợp không thuộc diện phải QTT trực tiếp với cơ quan thuế",
+    "options": {
+      "A": "Cá nhân chỉ có thu nhập chịu thuế tại Công ty/đơn vị A và thực tế tại thời điểm quyết toán thuế thu nhập cá nhân Cá nhân đang làm việc tại Công ty/đơn vị đó",
+      "B": "Cá nhân thuộc diện được điều chuyển từ Công ty/đơn vị cũ Công ty/đơn vị mới do sáp nhập/ hợp nhất/chia/tách/chuyển đổi loại hình doanh nghiệp và 2 Công ty/đơn vị này trong cùng một hệ thống",
+      "C": "Cá nhân chỉ có thu nhập chịu thuế tại 1 Công ty/đơn vị và thực tế tại thời điểm quyết toán thuế thu nhập cá nhân Cá nhân đang làm việc tại Công ty/đơn vị đó và đã ủy quyền quyết toán thuế cho Công ty/đơn vị quyết toán thay",
+      "D": "Cá nhân có thu nhập chịu thuế tại Công ty/đơn vị A và có thu nhập vãng lai ở các nơi khác bình quân tháng trong năm không quá 10 triệu đồng /tháng đã được đơn vị trả thu nhập khấu trừ tại nguồn và không có nhu cầu quyết toán thuế đối với phần thu nhập vãng lai."
+    },
+    "answer": "Cá nhân chỉ có thu nhập chịu thuế tại 1 Công ty/đơn vị và thực tế tại thời điểm quyết toán thuế thu nhập cá nhân Cá nhân đang làm việc tại Công ty/đơn vị đó và đã ủy quyền quyết toán thuế cho Công ty/đơn vị quyết toán thay"
+  },
+  {
+    "question": "Trường hợp nào sau đây thuộc diện phải QTT năm 2024 trực tiếp với cơ quan thuế",
+    "options": {
+      "A": "Ông A làm việc cho Công ty X đến tháng 1/2025 thì nghỉ hưu. Thời điểm Công ty X quyết toán là tháng 3/2025",
+      "B": "Ông B ký hợp đồng lao động không thời hạn với công ty Y từ tháng 5/2024, đến thời điểm quyết toán thuế TNCN năm 2024 ông B vẫn đang làm việc tại đó. Biết rằng từ tháng 01 đến tháng 04 năm 2024 ông B không có thu nhập ở nơi nào khác.",
+      "C": "Ông C năm 2024 chỉ làm việc tại Công Ty Z và giảm trừ bản thân tại đó",
+      "D": "Ông D năm 2024 làm việc tại Công Ty Z và giảm trừ bản thân tại đó, đồng thời có nhận 1 khoản thu nhập vãng lai cho việc đi dự hội nghị là 3 triệu đồng, đơn vị trả thu nhập đã khấu trừ 300 nghìn đồng tiền thuế TNCN. Tại thời điểm quyết toán ông D vẫn đang làm việc tại Công ty Z"
+    },
+    "answer": "Ông A làm việc cho Công ty X đến tháng 1/2025 thì nghỉ hưu. Thời điểm Công ty X quyết toán là tháng 3/2025"
+  },
+  {
+    "question": "Cá nhân nộp tờ khai QTT TNCN năm 2024 vào thời điểm nào thì sẽ bị xử phạt VPHC?",
+    "options": {
+      "a": "05/04/2025",
+      "b": "04/05/2025",
+      "c": "05/05/2025",
+      "d": "Không có đáp án đúng"
+    },
+    "answer": "Không có đáp án đúng"
+  },
+  {
+    "question": "Cá nhân nộp tờ khai QTT TNCN năm 2024 vào thời điểm nào thì không bị xử phạt VPHC?",
+    "options": {
+      "a": "06/05/2025",
+      "b": "05/06/2025",
+      "c": "05/05/2025",
+      "d": "Không có đáp án đúng"
+    },
+    "answer": "05/05/2025"
+  },
+  {
+    "question": "Cá nhân nộp tờ khai QTT TNCN năm 2024 vào ngày 05/5/2025 thi bị xử phạt VPHC với số tiền phạt là bao nhiêu?",
+    "options": {
+      "a": "1.750.000 đồng",
+      "b": "3.500.000 đồng",
+      "c": "750.000 đồng",
+      "d": "Không bị xử phạt"
+    },
+    "answer": "Không bị xử phạt"
+  },
+  {
+    "question": "Cá nhân nộp tờ khai QTT TNCN năm 2024 vào ngày 06/5/2025 thi bị xử phạt VPHC với số tiền phạt là bao nhiêu?",
+    "options": {
+      "a": "Cảnh cáo",
+      "b": "1.750.000 đồng",
+      "c": "3.500.000 đồng",
+      "d": "Không bị xử phạt"
+    },
+    "answer": "1.750.000 đồng"
+  },
+  {
+    "question": "Cá nhân nộp tờ khai QTT TNCN năm 2024 vào ngày 20/7/2025 thi bị xử phạt VPHC với số tiền phạt là bao nhiêu?",
+    "options": {
+      "a": "Cảnh cáo",
+      "b": "1.750.000 đồng",
+      "c": "3.500.000 đồng",
+      "d": "5.750.000 đồng"
+    },
+    "answer": "5.750.000 đồng"
+  },
+  {
+    "question": "Cá nhân nộp tờ khai QTT TNCN năm 2024 vào ngày 22/10/2025 với số tiền phát sinh trên tờ khai là 900.000 đồng thì bị xử phạt VPHC với số tiền phạt là bao nhiêu?",
+    "options": {
+      "a": "900.000 đồng",
+      "b": "1.350.000 đồng",
+      "c": "5.750.000 đồng",
+      "d": "Không có đáp án đúng"
+    },
+    "answer": "1.350.000 đồng"
+  },
+  {
+    "question": "Cá nhân nộp tờ khai QTT TNCN năm 2024 vào ngày 15/6/2025 thi bị xử phạt VPHC với số tiền phạt là bao nhiêu?",
+    "options": {
+      "a": "Cảnh cáo",
+      "b": "1.750.000 đồng",
+      "c": "3.250.000 đồng",
+      "d": "5.750.000 đồng"
+    },
+    "answer": "3.250.000 đồng"
+  },
+  {
+    "question": "Cá nhân nộp tờ khai QTT TNCN năm 2024 vào ngày 30/11/2025 với số tiền phát sinh trên tờ khai là 4.500.000 đồng. NNT đã tự giác nộp đủ tiền thuế và tiền chậm nộp trước khi cơ quan thuế lập biên bản thì bị xử phạt VPHC với số tiền phạt là bao nhiêu?",
+    "options": {
+      "a": "5.750.000 đồng",
+      "b": "9.000.000 đồng",
+      "c": "4.500.000 đồng",
+      "d": "10.000.000 đồng"
+    },
+    "answer": "5.750.000 đồng"
+  },
+  {
+    "question": "Cá nhân nộp tờ khai QTT TNCN năm 2024 vào ngày 30/11/2025 với số tiền phát sinh trên tờ khai là 25.500.000 đồng. NNT đã tự giác nộp đủ tiền thuế và tiền chậm nộp trước khi cơ quan thuế lập biên bản thì bị xử phạt VPHC với số tiền phạt là bao nhiêu?",
+    "options": {
+      "a": "5.750.000 đồng",
+      "b": "9.000.000 đồng",
+      "c": "4.500.000 đồng",
+      "d": "10.000.000 đồng"
+    },
+    "answer": "10.000.000 đồng"
+  },
+  {
+    "question": "Tính số thuế còn phải nộp sau QTT TNCN năm 2024 đối với cá nhân có dữ liệu nguồn thu nhập như sau:\n-Công ty A: 296.793.600 đồng, thuế đã khấu trừ 0 đồng (Bảng kê 05-1/BK-QTT-TNCN)\n-Công ty B: 190.660.000 đồng, thuế đã khấu trừ 0 đồng (Bảng kê 05-1/BK-QTT-TNCN)\nBiết NNT không có người phụ thuộc và được giảm trừ 12.285.000 đồng Bảo hiểm bắt buộc",
+    "options": {
+      "a": "48.383.720",
+      "b": "43.833.720",
+      "c": "48.833.720",
+      "d": "43.383.720"
+    },
+    "answer": "48.833.720"
+  },
+  {
+    "question": "Tính số thuế còn phải nộp sau QTT TNCN năm 2024 đối với cá nhân có dữ liệu nguồn thu nhập như sau:\n-Công ty A: 415.110.921 đồng, thuế đã khấu trừ 7.707.543 đồng (Bảng kê 05-1/BK-QTT-TNCN)\n-Công ty B: 72.346.000 đồng, thuế đã khấu trừ 0 đồng (Bảng kê 05-1/BK-QTT-TNCN)\nBiết NNT có 3 người phụ thuộc được giảm trừ 12 tháng và được giảm trừ 17.635.494 đồng Bảo hiểm bắt buộc",
+    "options": {
+      "a": "10.205.671",
+      "b": "10.206.571",
+      "c": "10.205.761",
+      "d": "10.025.671"
+    },
+    "answer": "10.205.671"
+  },
+  {
+    "question": "NNT có hoạt động xây dựng theo quy định của pháp luật về hệ thống ngành kinh tế quốc dân và quy định của pháp luật chuyên ngành trên nhiều địa bàn cấp tỉnh khác nơi người nộp thuế có trụ sở chính. Trường hợp người nộp thuế không phát sinh số thuế phải nộp theo hồ sơ khai thuế GTGT thì có cần phải xác định số thuế phải nộp cho các tỉnh nơi được hưởng nguồn thu ngân sách nhà nước không ?",
+    "options": {
+      "a": "Có",
+      "b": "Không",
+      "c": "NNT được lựa chọn có hoặc không"
+    },
+    "answer": "Có"
+  },
+  {
+    "question": "Hoạt động chuyển nhượng bất động sản của dự án đầu tư cơ sở hạ tầng, nhà để chuyển nhượng (bao gồm cả trường hợp có thu tiền ứng trước của khách hàng theo tiến độ) tại nơi có hoạt động chuyển nhượng bất động sản trên nhiều địa bàn cấp tỉnh khác nơi người nộp thuế có trụ sở chính có thuộc trường hợp được phân bổ thuế GTGT không ?",
+    "options": {
+      "a": "Có",
+      "b": "Không",
+      "c": "Không có quy định"
+    },
+    "answer": "Không"
+  },
+  {
+    "question": "Phân bổ thuế giá trị gia tăng phải nộp đối với hoạt động chuyển nhượng bất động sản : Số thuế giá trị gia tăng phải nộp cho từng tỉnh của hoạt động chuyển nhượng bất động sản bằng (=) doanh thu chưa có thuế giá trị gia tăng đối với hoạt động chuyển nhượng bất động sản tại từng tỉnh nhân (x) với bao nhiêu % ?",
+    "options": {
+      "a": "1",
+      "b": "2",
+      "c": "5",
+      "d": "10"
+    },
+    "answer": "1"
+  },
+  {
+    "question": "Thời hạn nộp hồ sơ khai thuế quý",
+    "options": {
+      "a": "Chậm nhất là ngày thứ 30 của tháng đầu quý tiếp theo quý phát sinh nghĩa vụ thuế đối với trường hợp khai và nộp theo quý",
+      "b": "Chậm nhất là ngày cuối cùng của tháng đầu quý tiếp theo quý phát sinh nghĩa vụ thuế đối với trường hợp khai và nộp theo quý",
+      "c": "Chậm nhất là ngày cuối cùng của tháng cuối quý phát sinh nghĩa vụ thuế đối với trường hợp khai và nộp theo quý",
+      "d": "Chậm nhất là ngày thứ 30 của tháng cuối quý phát sinh nghĩa vụ thuế đối với trường hợp khai và nộp theo quý"
+    },
+    "answer": "Chậm nhất là ngày cuối cùng của tháng đầu quý tiếp theo quý phát sinh nghĩa vụ thuế đối với trường hợp khai và nộp theo quý"
+  },
+  {
+    "question": "Người nộp thuế phát hiện hồ sơ khai thuế đã nộp cho cơ quan thuế có sai, sót thì được khai bổ sung hồ sơ khai thuế trong thời hạn 10 năm kể từ ngày hết thời hạn nộp hồ sơ khai thuế của kỳ tính thuế có sai, sót trong trường hợp :",
+    "options": {
+      "a": "Trước khi cơ quan thuế, cơ quan có thẩm quyền công bố quyết định thanh tra, kiểm tra",
+      "b": "Trước khi cơ quan thuế, cơ quan có thẩm quyền công bố biên bản thanh tra, kiểm tra",
+      "c": "Sau khi cơ quan thuế , cơ quan có thẩm quyền đã ban hành kết luận, quyết định xử lý về thuế sau thanh tra, kiểm tra tại trụ sở của NNT mà NNT khai bổ sung hồ sơ khai thuế làm tăng số tiền thuế phải nộp; giảm, hoàn và bị xử phạt vi phạm hành chính về quản lý thuế đối với hành vi quy định tại Điều 142 và Điều 143 của Luật QLT số 38/2019/QH14"
+    },
+    "answer": "Trước khi cơ quan thuế, cơ quan có thẩm quyền công bố quyết định thanh tra, kiểm tra"
+  },
+  {
+    "question": "Khai thuế giá trị gia tăng theo quý áp dụng đối với:",
+    "options": {
+      "a": "Người nộp thuế thuộc diện khai thuế giá trị gia tăng theo tháng nếu có tổng doanh thu bán hàng hóa và cung cấp dịch vụ của năm trước liền kề từ 50 tỷ đồng trở xuống thì được khai thuế giá trị gia tăng theo quý",
+      "b": "Người nộp thuế thuộc diện khai thuế giá trị gia tăng theo tháng nếu có tổng doanh thu bán hàng hóa và cung cấp dịch vụ của năm trước liền kề từ 50 tỷ đồng trở lên thì được khai thuế giá trị gia tăng theo quý",
+      "c": "Người nộp thuế thuộc diện khai thuế giá trị gia tăng theo tháng nếu có tổng doanh thu bán hàng hóa và cung cấp dịch vụ của năm trước từ 50 tỷ đồng trở lên thì được khai thuế giá trị gia tăng theo quý",
+      "d": "Người nộp thuế thuộc diện khai thuế giá trị gia tăng theo tháng nếu có tổng doanh thu bán hàng hóa và cung cấp dịch vụ của năm trước từ 50 tỷ đồng trở xuống thì được khai thuế giá trị gia tăng theo quý"
+    },
+    "answer": "Người nộp thuế thuộc diện khai thuế giá trị gia tăng theo tháng nếu có tổng doanh thu bán hàng hóa và cung cấp dịch vụ của năm trước liền kề từ 50 tỷ đồng trở xuống thì được khai thuế giá trị gia tăng theo quý"
+  },
+  {
+    "question": "Thời hạn người nộp thuế được khai bổ sung hồ sơ khai thuế khi phát hiện hồ sơ khai thuế đã nộp cho cơ quan thuế có sai, sót?",
+    "options": {
+      "a": "Trong thời hạn 10 năm kể từ ngày hết thời hạn nộp hồ sơ khai thuế của kỳ tính thuế có sai, sót nhưng trước khi cơ quan thuế, cơ quan có thẩm quyền công bố quyết định thanh tra, kiểm tra",
+      "b": "Trong thời hạn 15 năm kể từ ngày hết thời hạn nộp hồ sơ khai thuế của kỳ tính thuế có sai, sót nhưng trước khi cơ quan thuế, cơ quan có thẩm quyền công bố quyết định thanh tra, kiểm tra",
+      "c": "Bất kỳ thời điểm nào"
+    },
+    "answer": "Trong thời hạn 10 năm kể từ ngày hết thời hạn nộp hồ sơ khai thuế của kỳ tính thuế có sai, sót nhưng trước khi cơ quan thuế, cơ quan có thẩm quyền công bố quyết định thanh tra, kiểm tra"
+  },
+  {
+    "question": "NNT đang ký kê khai thuế GTGT theo phương pháp khấu trừ vừa có hoạt động sản xuất kinh doanh tại trụ sở chính vừa có hoạt động chuyển nhượng bất động sản của dự án đầu tư cơ sở hạ tầng, nhà để chuyển nhượng (bao gồm cả trường hợp có thu tiền ứng trước của khách hàng theo tiến độ) tại nơi có hoạt động chuyển nhượng bất động sản thì thực hiện kê khai hồ sơ khai thuế GTGT như thế nào ?",
+    "options": {
+      "a": "Kê khai tờ khai 01/GTGT tại trụ sở chính và tờ khai 01/GTGT tại có hoạt động chuyển nhượng bất động sản của dự án đầu tư cơ sở hạ tầng, nhà để chuyển nhượng",
+      "b": "Kê khai tờ khai 01/GTGT tại trụ sở chính và tờ khai 05/GTGT tại nơi có hoạt động chuyển nhượng bất động sản của dự án đầu tư cơ sở hạ tầng, nhà để chuyển nhượng",
+      "c": "Kê khai tờ khai 01/GTGT tại trụ sở chính và tờ khai 02/GTGT tại nơi có hoạt động chuyển nhượng bất động sản của dự án đầu tư cơ sở hạ tầng, nhà để chuyển nhượng",
+      "d": "Kê khai tờ khai 01/GTGT tại trụ sở chính"
+    },
+    "answer": "Kê khai tờ khai 01/GTGT tại trụ sở chính và tờ khai 01/GTGT tại có hoạt động chuyển nhượng bất động sản của dự án đầu tư cơ sở hạ tầng, nhà để chuyển nhượng"
+  },
+  {
+    "question": "Theo Luật, người nộp thuế phải thực hiện việc tính thuế như thế nào?",
+    "options": {
+      "a": "Tự tính, tự nộp",
+      "b": "Cơ quan thuế xác định",
+      "c": "Người nộp thuế tự tính số tiền thuế phải nộp, trừ trường hợp việc tính thuế do cơ quan quản lý thuế thực hiện theo quy định của Chính phủ"
+    },
+    "answer": "Người nộp thuế tự tính số tiền thuế phải nộp, trừ trường hợp việc tính thuế do cơ quan quản lý thuế thực hiện theo quy định của Chính phủ"
+  },
+  {
+    "question": "Thời hạn nộp hồ sơ khai thuế theo tháng là bao lâu kể từ ngày kết thúc kỳ tính thuế?",
+    "options": {
+      "a": "Chậm nhất ngày 10 tháng sau",
+      "b": "Chậm nhất ngày 15 tháng sau",
+      "c": "Chậm nhất ngày 20 tháng sau",
+      "d": "Chậm nhất ngày 25 tháng sau"
+    },
+    "answer": "Chậm nhất ngày 20 tháng sau"
+  },
+  {
+    "question": "NNT thực hiện kê khai thuế GTGT theo tháng. Ngày 18/09/2025 NNT đã nộp hồ sơ khai thuế tháng 08/2025 chính thức. Trường hợp ngày 19/08/2025 NNT khi phát hiện sai sót trong tờ khai tháng 08/2025, người nộp thuế cần làm gì?",
+    "options": {
+      "a": "Kê khai bổ sung hồ sơ khai thuế",
+      "b": "Kê khai lại tờ khai chính thức",
+      "c": "NNT không phải kê khai bổ sung"
+    },
+    "answer": "Kê khai bổ sung hồ sơ khai thuế"
+  },
+  {
+    "question": "Thời hạn nộp hồ sơ khai thuế của doanh nghiệp đối với loại thuế có kỳ tính thuế theo năm là ngày nào ?",
+    "options": {
+      "a": "Chậm nhất là ngày cuối cùng của tháng thứ 3 kể từ ngày kết thúc năm dương lịch hoặc năm tài chính đối với hồ sơ quyết toán thuế năm",
+      "b": "Chậm nhất là ngày cuối cùng của tháng đầu tiên của năm dương lịch hoặc năm tài chính đối với hồ sơ khai thuế năm",
+      "c": "Chậm nhất là ngày cuối cùng của tháng thứ 4 kể từ ngày kết thúc năm dương lịch đối với hồ sơ quyết toán thuế",
+      "d": "A và B"
+    },
+    "answer": "A và B"
+  },
+  {
+    "question": "Người nộp thuế không phải nộp hồ sơ khai thuế trong các trường hợp sau đây",
+    "options": {
+      "a": "Người nộp thuế chỉ có hoạt động, kinh doanh thuộc đối tượng không chịu thuế theo quy định của pháp luật về thuế đối với từng loại thuế.",
+      "b": "Người nộp thuế tạm ngừng hoạt động, kinh doanh theo quy định tại Điều 4 Nghị định này.",
+      "c": "Doanh nghiệp chế xuất chỉ có hoạt động xuất khẩu thì không phải nộp hồ sơ khai thuế giá trị gia tăng",
+      "d": "Cả 3 trường hợp trên"
+    },
+    "answer": "Cả 3 trường hợp trên"
+  },
+  {
+    "question": "Người nộp thuế có hoạt động kinh doanh vận tải mà các tuyến đường vận tải đi qua địa bàn các tỉnh khác nơi người nộp thuế đóng trụ sở chính thì có phải nộp Bảng phân bổ số thuế GTGT phải nộp không?",
+    "options": {
+      "a": "Có",
+      "b": "Không",
+      "c": "Không có quy định"
+    },
+    "answer": "Không"
+  },
+  {
+    "question": "Người nộp thuế có hoạt động chuyển nhượng bất động sản của dự án đầu tư cơ sở hạ tầng, nhà để chuyển nhượng khác tỉnh, thành phố nơi có trụ sở chính thì nộp hồ sơ khai thuế giá trị gia tăng tại đâu?",
+    "options": {
+      "a": "Cơ quan thuế nơi có hoạt động kinh doanh khác tỉnh, thành phố nơi có trụ sở chính",
+      "b": "Trụ sở chính",
+      "c": "Không có quy định"
+    },
+    "answer": "Cơ quan thuế nơi có hoạt động kinh doanh khác tỉnh, thành phố nơi có trụ sở chính"
+  },
+  {
+    "question": "Thời điểm cơ quan thuế gửi Thông báo đôn đốc nộp hồ sơ khai thuế cho người nộp thuế",
+    "options": {
+      "a": "Trong thời hạn 05 (năm) ngày kể từ ngày kết thúc thời hạn nộp hồ sơ khai thuế, hoặc kết thúc thời hạn gia hạn nộp hồ sơ khai thuế.",
+      "b": "Trong thời hạn 05 (năm) ngày làm việc kể từ ngày kết thúc thời hạn nộp hồ sơ khai thuế, hoặc kết thúc thời hạn gia hạn nộp hồ sơ khai thuế."
+    },
+    "answer": "Trong thời hạn 05 (năm) ngày làm việc kể từ ngày kết thúc thời hạn nộp hồ sơ khai thuế, hoặc kết thúc thời hạn gia hạn nộp hồ sơ khai thuế."
+  },
+  {
+    "question": "Thời điểm cơ quan thuế gửi Thông báo đôn đốc nộp hồ sơ khai thuế lần 2 cho người nộp thuế",
+    "options": {
+      "a": "Sau 10 (mười) ngày làm việc kể từ ngày kết thúc thời hạn nộp hồ sơ khai thuế, hoặc kết thúc thời hạn gia hạn nộp hồ sơ khai thuế, hoặc kể từ ngày hết hạn giải trình, bổ sung hồ sơ theo thông báo của cơ quan thuế, nếu người nộp thuế chưa nộp hồ sơ khai thuế",
+      "b": "Sau 15 (mười lăm) ngày làm việc kể từ ngày kết thúc thời hạn nộp hồ sơ khai thuế, hoặc kết thúc thời hạn gia hạn nộp hồ sơ khai thuế, hoặc kể từ ngày hết hạn giải trình, bổ sung hồ sơ theo thông báo của cơ quan thuế, nếu người nộp thuế chưa nộp hồ sơ khai thuế",
+      "c": "Sau 5 (năm) ngày làm việc kể từ ngày kết thúc thời hạn nộp hồ sơ khai thuế, hoặc kết thúc thời hạn gia hạn nộp hồ sơ khai thuế, hoặc kể từ ngày hết hạn giải trình, bổ sung hồ sơ theo thông báo của cơ quan thuế, nếu người nộp thuế chưa nộp hồ sơ khai thuế"
+    },
+    "answer": "Sau 10 (mười) ngày làm việc kể từ ngày kết thúc thời hạn nộp hồ sơ khai thuế, hoặc kết thúc thời hạn gia hạn nộp hồ sơ khai thuế, hoặc kể từ ngày hết hạn giải trình, bổ sung hồ sơ theo thông báo của cơ quan thuế, nếu người nộp thuế chưa nộp hồ sơ khai thuế"
+  },
+  {
+    "question": "Cơ quan thuế gửi Thư nhắc nộp hồ sơ khai thuế gửi NNT hoặc đại lý thuế trước thời hạn phải nộp HSKT theo quy định áp dụng trong các trường hợp sau:",
+    "options": {
+      "a": "NNT mới thành lập hoặc mới phát sinh loại HSKT phải nộp",
+      "b": "NNT đã nộp HSKT quá thời hạn quy định của các kỳ kê khai trước đó",
+      "c": "Cả A và B"
+    },
+    "answer": "Cả A và B"
+  },
+  {
+    "question": "Sau 05 (năm) ngày làm việc kể từ thời điểm cơ quan thuế gửi Thông báo đôn đốc nộp hồ sơ khai thuế lần 2 nếu người nộp thuế tiếp tục không nộp hồ sơ khai thuế thi:",
+    "options": {
+      "a": "Cơ quan thuế thực hiện xác minh tình trạng hoạt động của NNT tại địa chỉ đã đăng ký với cơ quan đăng ký kinh doanh",
+      "b": "Cơ quan thuế ban hành giấy mời NNT lên làm việc tại cơ quan thuế",
+      "c": "Phòng QLDN chuyển hồ sơ sang bộ phận kiểm tra để thực hiện kiểm tra tại trụ sở NNT"
+    },
+    "answer": "Cơ quan thuế thực hiện xác minh tình trạng hoạt động của NNT tại địa chỉ đã đăng ký với cơ quan đăng ký kinh doanh"
+  },
+  {
+    "question": "Cơ quan thuế thực hiện xác minh tình trạng hoạt động của người nộp thuế tại địa chỉ đã đăng ký với cơ quan đăng ký kinh doanh trong trường hợp:",
+    "options": {
+      "a": "Sau 05 (năm) ngày kể từ thời điểm cơ quan thuế gửi Thông báo đôn đốc nộp hồ sơ khai thuế lần 2 nếu người nộp thuế tiếp tục không nộp hồ sơ khai thuế",
+      "b": "Sau 05 (năm) ngày làm việc kể từ thời điểm cơ quan thuế gửi Thông báo đôn đốc nộp hồ sơ khai thuế lần 2 nếu người nộp thuế tiếp tục không nộp hồ sơ khai thuế"
+    },
+    "answer": "Sau 05 (năm) ngày làm việc kể từ thời điểm cơ quan thuế gửi Thông báo đôn đốc nộp hồ sơ khai thuế lần 2 nếu người nộp thuế tiếp tục không nộp hồ sơ khai thuế"
+  },
+  {
+    "question": "Luật thuế GTGT số 48/2024/QH15 có hiệu lực từ ngày nào?",
+    "options": {
+      "a": "01/01/2025",
+      "b": "01/05/2025",
+      "c": "01/06/2025",
+      "d": "01/07/2025"
+    },
+    "answer": "01/07/2025"
+  },
+  {
+    "question": "Thông tư số 69/2025/TT-BTC có hiệu lực từ ngày nào?",
+    "options": {
+      "a": "01/05/2025",
+      "b": "01/06/2025",
+      "c": "01/07/2025",
+      "d": "01/01/2026"
+    },
+    "answer": "01/01/2026"
+  },
+  {
+    "question": "Luật thuế TNDN số 67/2025/QH15 có hiệu lực từ ngày nào?",
+    "options": {
+      "a": "14/06/2025",
+      "b": "01/07/2025",
+      "c": "01/10/2025",
+      "d": "01/01/2026"
+    },
+    "answer": "01/10/2025"
+  },
+  {
+    "question": "Nghị định số 70/2025/NĐ-CP có hiệu lực từ ngày nào?",
+    "options": {
+      "a": "20/03/2025",
+      "b": "01/04/2025",
+      "c": "01/05/2025",
+      "d": "01/06/2025"
+    },
+    "answer": "01/06/2025"
+  },
+  {
+    "question": "Nghị định số 70/2025/NĐ-CP sửa đổi, bổ sung cho Nghị định nào và quy định về nội dung gì?",
+    "options": {
+      "a": "Nghị định số 70/2025/NĐ-CP sửa đổi, bổ sung cho Nghị định 126/2020/NĐ-CP quy định về quản lý thuế",
+      "b": "Nghị định số 70/2025/NĐ-CP sửa đổi, bổ sung cho Nghị định 123/2020/NĐ-CP quy định về hóa đơn, chứng từ",
+      "c": "Nghị định số 70/2025/NĐ-CP sửa đổi, bổ sung cho Nghị định số 125/2020/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực thuế"
+    },
+    "answer": "Nghị định số 70/2025/NĐ-CP sửa đổi, bổ sung cho Nghị định 123/2020/NĐ-CP quy định về hóa đơn, chứng từ"
+  },
+  {
+    "question": "Theo quy định tại Nghị định số 70/2025/NĐ-CP, máy tính tiền là?",
+    "options": {
+      "a": "Máy tính tiền là hệ thống tính tiền bao gồm một thiết bị điện tử đồng bộ hoặc một hệ thống gồm nhiều thiết bị điện tử được kết hợp với nhau bằng giải pháp công nghệ thông tin có chức năng chung như: tính tiền, lưu trữ các giao dịch bán hàng, số liệu bán hàng.",
+      "b": "Máy tính tiền là hệ thống tính tiền bao gồm một thiết bị điện tử có chức năng chung như: tính tiền, lưu trữ các giao dịch bán hàng, số liệu bán hàng.",
+      "c": "Máy tính tiền là một thiết bị điện tử có chức năng chung như: tính tiền, lưu trữ các giao dịch bán hàng, số liệu bán hàng.",
+      "d": "Máy tính tiền là thiết bị điện tử được kết hợp với giải pháp công nghệ dùng để tính tiền, lưu trữ các giao dịch bán hàng, số liệu bán hàng."
+    },
+    "answer": "Máy tính tiền là hệ thống tính tiền bao gồm một thiết bị điện tử đồng bộ hoặc một hệ thống gồm nhiều thiết bị điện tử được kết hợp với nhau bằng giải pháp công nghệ thông tin có chức năng chung như: tính tiền, lưu trữ các giao dịch bán hàng, số liệu bán hàng."
+  },
+  {
+    "question": "Người bán hàng hóa, cung cấp dịch vụ được ủy nhiệm lập hóa đơn điện tử cho bên thứ ba là đối tượng nào?",
+    "options": {
+      "a": "Người bán hàng hóa, cung cấp dịch vụ được ủy nhiệm cho bên thứ ba là đối tượng thuộc trường hợp ngừng sử dụng hóa đơn điện tử theo quy định tại Điều 16 Nghị định số 123/2020/NĐ-CP (được sửa đổi, bổ sung tại khoản 12 Điều 1 Nghị định số 70/2025/NĐ-CP) để lập hóa đơn điện tử cho hoạt động bán hàng hóa, cung cấp dịch vụ;",
+      "b": "Người bán hàng hóa, cung cấp dịch vụ được ủy nhiệm cho bên thứ ba là đối tượng đủ điều kiện sử dụng hóa đơn điện tử quy định tại Nghị định số 123/2020/NĐ-CP (được sửa đổi, bổ sung tại khoản 12 Điều 1 Nghị định số 70/2025/NĐ-CP);",
+      "c": "Người bán hàng hóa, cung cấp dịch vụ được ủy nhiệm cho bên thứ ba là đối tượng đủ điều kiện sử dụng hóa đơn điện tử và không thuộc trường hợp ngừng sử dụng hóa đơn điện tử theo quy định tại Điều 16 Nghị định số 123/2020/NĐ-CP (được sửa đổi, bổ sung tại khoản 4 Điều 9 Nghị định số 70/2025/NĐ-CP) để lập hóa đơn điện tử cho hoạt động bán hàng hóa, cung cấp dịch vụ;"
+    },
+    "answer": "Người bán hàng hóa, cung cấp dịch vụ được ủy nhiệm cho bên thứ ba là đối tượng đủ điều kiện sử dụng hóa đơn điện tử và không thuộc trường hợp ngừng sử dụng hóa đơn điện tử theo quy định tại Điều 16 Nghị định số 123/2020/NĐ-CP (được sửa đổi, bổ sung tại khoản 4 Điều 9 Nghị định số 70/2025/NĐ-CP) để lập hóa đơn điện tử cho hoạt động bán hàng hóa, cung cấp dịch vụ;"
+  },
+  {
+    "question": "Hóa đơn điện tử do bên nhận ủy nhiệm lập có phải phù hợp với phương pháp tính thuế của bên ủy nhiệm không?",
+    "options": {
+      "a": "Có",
+      "b": "Không",
+      "c": "Không có quy định"
+    },
+    "answer": "Có"
+  },
+  {
+    "question": "Các trường hợp bán hàng hóa, cung cấp dịch vụ khác với số lượng lớn, phát sinh thường xuyên, cần có thời gian đối soát số liệu giữa doanh nghiệp bán hàng hóa, cung cấp dịch vụ và khách hàng, đối tác thì áp dụng hóa đơn điện tử như thế nào?",
+    "options": {
+      "a": "Các trường hợp bán hàng hóa, cung cấp dịch vụ khác với số lượng lớn, phát sinh thường xuyên, cần có thời gian đối soát số liệu giữa doanh nghiệp bán hàng hóa, cung cấp dịch vụ và khách hàng, đối tác được lập hóa đơn theo quy định tại khoản 1 Điều 9 Nghị định số 123/2020/NĐ-CP",
+      "b": "Các trường hợp bán hàng hóa, cung cấp dịch vụ khác với số lượng lớn, phát sinh thường xuyên, cần có thời gian đối soát số liệu giữa doanh nghiệp bán hàng hóa, cung cấp dịch vụ và khách hàng, đối tác được lập hóa đơn theo quy định tại điểm b khoản 6 Điều 1 Nghị định số 70/2025/NĐ-CP bao gồm: sản phẩm phái sinh theo quy định của pháp luật về chứng khoán, dịch vụ chứng khoán, pháp luật về chứng khoán và pháp luật về thương mại được quy định tại Luật Thuế giá trị gia tăng, dịch vụ cung cấp suất ăn công nghiệp, dịch vụ của sở giao dịch hàng hóa, dịch vụ thông tin tín dụng, dịch vụ kinh doanh vận tải hành khách bằng xe taxi (đối với khách hàng là các doanh nghiệp, tổ chức).",
+      "c": "Các trường hợp bán hàng hóa, cung cấp dịch vụ khác với số lượng lớn, phát sinh thường xuyên, cần có thời gian đối soát số liệu giữa doanh nghiệp bán hàng hóa, cung cấp dịch vụ và khách hàng, đối tác được lập hóa đơn theo quy định tại khoản 2 Điều 9 Nghị định số 123/2020/NĐ-CP..",
+      "d": "Các trường hợp bán hàng hóa, cung cấp dịch vụ khác với số lượng lớn, phát sinh thường xuyên, cần có thời gian đối soát số liệu giữa doanh nghiệp bán hàng hóa, cung cấp dịch vụ và khách hàng, đối tác được lập hóa đơn theo quy định tại khoản 3 Điều 9 Nghị định số 123/2020/NĐ-CP."
+    },
+    "answer": "Các trường hợp bán hàng hóa, cung cấp dịch vụ khác với số lượng lớn, phát sinh thường xuyên, cần có thời gian đối soát số liệu giữa doanh nghiệp bán hàng hóa, cung cấp dịch vụ và khách hàng, đối tác được lập hóa đơn theo quy định tại điểm b khoản 6 Điều 1 Nghị định số 70/2025/NĐ-CP bao gồm: sản phẩm phái sinh theo quy định của pháp luật về chứng khoán, dịch vụ chứng khoán, pháp luật về chứng khoán và pháp luật về thương mại được quy định tại Luật Thuế giá trị gia tăng, dịch vụ cung cấp suất ăn công nghiệp, dịch vụ của sở giao dịch hàng hóa, dịch vụ thông tin tín dụng, dịch vụ kinh doanh vận tải hành khách bằng xe taxi (đối với khách hàng là các doanh nghiệp, tổ chức)."
+  },
+  {
+    "question": "Thông tư số 32/2025/TT-BTC có hiệu lực từ ngày nào?",
+    "options": {
+      "a": "01/05/2025",
+      "b": "01/06/2025",
+      "c": "01/07/2025",
+      "d": "01/08/2025"
+    },
+    "answer": "01/06/2025"
+  },
+  {
+    "question": "Nghị định số 236/2025/QH15 quy định về nội dung gì?",
+    "options": {
+      "a": "quy định chi tiết một số điều của Luật thuế TNDN số 67/2025/QH15",
+      "b": "quy định chi tiết một số điều của Luật thuế GTGT số 48/2024/QH15",
+      "c": "quy định chi tiết một số điều của nghị quyết số 68/NQ-TW ngày 04/5/2025 của Bộ chính trị về phát triển kinh tế tư nhân",
+      "d": "quy định chi tiết một số điều của nghị quyết số 107/2023/qh15 ngày 29 tháng 11 năm 2023 của quốc hội về việc áp dụng thuế thu nhập doanh nghiệp bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu"
+    },
+    "answer": "quy định chi tiết một số điều của nghị quyết số 107/2023/qh15 ngày 29 tháng 11 năm 2023 của quốc hội về việc áp dụng thuế thu nhập doanh nghiệp bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu"
+  },
+  {
+    "question": "Cấp hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh là hóa đơn bán hàng trong các trường hợp nào?",
+    "options": {
+      "a": "Hộ kinh doanh, cá nhân kinh doanh theo quy định tại khoản 4 Điều 91 Luật Quản lý thuế số 38/2019/QH14 không đáp ứng điều kiện phải sử dụng hóa đơn điện tử có mã của cơ quan thuế nhưng cần có hóa đơn để giao cho khách hàng;",
+      "b": "Tổ chức không kinh doanh nhưng có phát sinh giao dịch bán hàng hóa, cung cấp dịch vụ;",
+      "c": "Doanh nghiệp sau khi đã giải thể, phá sản, đã chấm dứt hiệu lực mã số thuế có phát sinh thanh lý tài sản cần có hóa đơn để giao cho người mua;",
+      "d": "Doanh nghiệp, tổ chức kinh tế, hộ kinh doanh, cá nhân kinh doanh thuộc diện nộp thuế giá trị gia tăng theo phương pháp trực tiếp thuộc các trường hợp theo quy định tại điểm a.1.4 khoản 2 Điều 13 Nghị định số 123/2020/NĐ-CP được sửa đổi, bổ sung tại khoản 10 Điều 1 Nghị định số 70/2025/NĐ-CP",
+      "e": "Tất cả đáp án trên"
+    },
+    "answer": "Tất cả đáp án trên"
+  }
+]

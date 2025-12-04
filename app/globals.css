@@ -1,0 +1,145 @@
+/* ==== PAGE LAYOUT ==== */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* ==== TITLE ==== */
+.title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #222;
+  margin-bottom: 40px;
+  animation: fade-in 0.8s ease forwards;
+}
+
+/* ==== SEARCH BOX ==== */
+.search-box {
+  max-width: 700px;
+  margin: auto;
+  background: #fff;
+  padding: 16px 22px;
+  border-radius: 50px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.1);
+
+  display: flex;
+  gap: 14px;
+  align-items: center;
+
+  animation: slide-up 0.8s ease forwards;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 20px;
+  padding: 8px;
+  background: transparent;
+}
+
+.search-btn {
+  background: #0070f3;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  font-size: 18px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.search-btn:hover {
+  background: #005ad1;
+  transform: scale(1.05);
+}
+
+.search-btn:active {
+  transform: scale(0.95);
+}
+
+/* ==== LOADING ==== */
+.loading {
+  margin-top: 20px;
+  font-size: 20px;
+  animation: fade-in 0.5s ease infinite alternate;
+}
+
+/* ==== RESULT LIST ==== */
+.result-list {
+  max-width: 700px;
+  margin: 30px auto 0;
+}
+
+.result-item {
+  background: #fff;
+  padding: 20px;
+  margin-top: 14px;
+  border-radius: 16px;
+  box-shadow: 0px 5px 18px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+/* ==== TEXT ==== */
+.question {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.answer {
+  font-size: 18px;
+  color: #555;
+}
+
+/* ==== NO RESULT ==== */
+.no-result {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #444;
+}
+
+/* ==== ANIMATIONS ==== */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fade-in-up 0.6s ease forwards;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
